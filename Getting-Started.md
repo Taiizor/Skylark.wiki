@@ -1,7 +1,7 @@
 ## So how do I start?
 
 ### Installation
-EPPlus is distributed via Microsofts package manager [Nuget](https://www.nuget.org/). We refer to [this page](https://docs.microsoft.com/en-us/nuget/) for detailed descriptions on how to get started/use NuGet. Here is a link to the [Skylark NuGet package](https://www.nuget.org/packages/Skylark/).
+EPPlus is distributed via Microsofts package manager [NuGet](https://www.nuget.org/). We refer to [this page](https://docs.microsoft.com/en-us/nuget/) for detailed descriptions on how to get started/use NuGet. Here is a link to the [Skylark NuGet package](https://www.nuget.org/packages/Skylark/).
 
 ## Start writing code
 Xxxxxx
