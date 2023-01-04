@@ -1,12 +1,12 @@
 ## [Home](Home)
 
-## Skylark wiki
+## Skylark Wiki
 * [Getting Started](Getting-Started)
 * [The Sample Project](The-Sample-Project)
-* [Configuration](wiki/Configuration)
+* [Configuration](Configuration)
 
 ### Versions
 * [What is new in Skylark](Whats-New)
 
-### [Roadmap](wiki/Roadmap)
-### [FAQ](wiki/FAQ)
+### [Roadmap](Roadmap)
+### [FAQ](FAQ)
