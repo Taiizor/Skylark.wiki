@@ -9,5 +9,4 @@
 * [What is new in Skylark](Whats-New)
 
 ### [Roadmap](wiki/Roadmap)
-
 ### [FAQ](wiki/FAQ)
