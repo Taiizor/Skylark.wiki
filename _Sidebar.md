@@ -1,6 +1,6 @@
 ## [Home](Home)
 
-## Skylark Wiki
+## Skylark wiki
 * [Getting Started](Getting-Started)
 * [The Sample Project](The-Sample-Project)
 * [Configuration](Configuration)
