@@ -16,5 +16,5 @@ The sample project is created in Visual Studio 2022.
 ## My name is Skylark
 Xxxxxxxxxxxxxxxxxxxxxxxx.
 ```C#
-	string Name = "Skylark";
+string Name = "Skylark";
 ```
