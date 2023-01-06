@@ -9,6 +9,11 @@
 * [StackOverflow](https://stackoverflow.com/questions/tagged/skylark)
 * [Discord](https://discord.gg/nxG977byXb)
 
+### Releases
+* [NuGet](https://www.nuget.org/packages/Skylark)
+* [Changelog](/Taiizor/Skylark/wiki/Changelog)
+* [Repository Structure](/Taiizor/Skylark/wiki/Repository-Structure)
+
 ### Versions
 * [What is new in Skylark](/Taiizor/Skylark/wiki/Whats-New)
 
