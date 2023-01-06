@@ -9,9 +9,21 @@
 
 ### Extensions
 * [Cascading Style Sheets](/Taiizor/Skylark/wiki/Cascading-Style-Sheets)
+* [Hypertext Markup Language](/Taiizor/Skylark/wiki/Hypertext-Markup-Language)
+* [](/Taiizor/Skylark/wiki/)
+* [](/Taiizor/Skylark/wiki/)
+* [](/Taiizor/Skylark/wiki/)
+* [](/Taiizor/Skylark/wiki/)
+* [](/Taiizor/Skylark/wiki/)
+* [](/Taiizor/Skylark/wiki/)
+* [](/Taiizor/Skylark/wiki/)
+* [](/Taiizor/Skylark/wiki/)
+* [](/Taiizor/Skylark/wiki/)
+* [](/Taiizor/Skylark/wiki/)
 
 ### Helpers
 * [Currency](/Taiizor/Skylark/wiki/Currency)
+* [Fibonacci](/Taiizor/Skylark/wiki/Fibonacci)
 
 ## The community
 * [StackOverflow](https://stackoverflow.com/questions/tagged/skylark)
