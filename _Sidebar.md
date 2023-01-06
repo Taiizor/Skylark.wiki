@@ -8,10 +8,10 @@
 ## Using Skylark
 
 ### Extensions
-* [Cascading Style Sheets](/Taiizor/Skylark/wiki/Extensions/Cascading-Style-Sheets)
+* [Cascading Style Sheets](/Taiizor/Skylark/wiki/Cascading-Style-Sheets)
 
 ### Helpers
-* [Currency](/Taiizor/Skylark/wiki/Helpers/Currency)
+* [Currency](/Taiizor/Skylark/wiki/Currency)
 
 ## The community
 * [StackOverflow](https://stackoverflow.com/questions/tagged/skylark)
