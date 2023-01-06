@@ -5,16 +5,24 @@
 * [The Sample Project](/Taiizor/Skylark/wiki/The-Sample-Project)
 * [Configuration](/Taiizor/Skylark/wiki/Configuration)
 
-### The community
+## Using Skylark
+
+### Extensions
+* [Cascading Style Sheets](/Taiizor/Skylark/wiki/Extensions/Cascading-Style-Sheets)
+
+### Helpers
+* [Currency](/Taiizor/Skylark/wiki/Helpers/Currency)
+
+## The community
 * [StackOverflow](https://stackoverflow.com/questions/tagged/skylark)
 * [Discord](https://discord.gg/nxG977byXb)
 
-### Releases
+## Releases
 * [NuGet](https://www.nuget.org/packages/Skylark)
 * [Changelog](/Taiizor/Skylark/wiki/Changelog)
 * [Repository Structure](/Taiizor/Skylark/wiki/Repository-Structure)
 
-### Versions
+## Versions
 * [What is new in Skylark](/Taiizor/Skylark/wiki/Whats-New)
 
 ### [Roadmap](/Taiizor/Skylark/wiki/Roadmap)
