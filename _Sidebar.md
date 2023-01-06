@@ -5,6 +5,10 @@
 * [The Sample Project](/Taiizor/Skylark/wiki/The-Sample-Project)
 * [Configuration](/Taiizor/Skylark/wiki/Configuration)
 
+### The community
+* [StackOverflow](https://stackoverflow.com/questions/tagged/skylark)
+* [Discord](https://discord.gg/nxG977byXb)
+
 ### Versions
 * [What is new in Skylark](/Taiizor/Skylark/wiki/Whats-New)
 
