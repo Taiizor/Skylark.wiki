@@ -1,3 +1,5 @@
+> Maintaining good quality documentation is a priority for Skylark. If you find missing or inaccurate content, or if you'd like to extend the wiki with a topic or tutorial, please let us know via the issue tracker.
+
 # Welcome to the Skylark wiki!
 
 ## Documentation
