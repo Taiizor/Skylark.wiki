@@ -1,5 +1,6 @@
 ## 1.0.1.0
  * Password Extension | Meter - Added ([@Taiizor](https://github.com/Taiizor))
+ * Word Extension | List & Paragraph - Bug Fix ([@Taiizor](https://github.com/Taiizor))
 
 ## History
 
