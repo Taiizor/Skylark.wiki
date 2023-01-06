@@ -1,8 +1,11 @@
-## 1.0.0.9
- * Text Extension - Added ([@Taiizor](https://github.com/Taiizor))
- * Fibonacci Helper - Added ([@Taiizor](https://github.com/Taiizor))
+## 1.0.1.0
+ * Password Extension | Meter - Added ([@Taiizor](https://github.com/Taiizor))
 
 ## History
+
+##$ 1.0.0.9
+ * Text Extension - Added ([@Taiizor](https://github.com/Taiizor))
+ * Fibonacci Helper - Added ([@Taiizor](https://github.com/Taiizor))
 
 ### Version 1.0.0.5
 * Major changes have been made.
