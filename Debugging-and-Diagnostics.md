@@ -2,4 +2,4 @@ When Skylark is not behaving as you expect, this may be caused by an internal ex
 
 ## Debug Symbols
 
-Most Skylark packages include debug symbols (_.PDB) on http://symbolsource.org - adding it as a symbol server in Visual Studio can help when determining the cause of an exception from a sink.
+Most Skylark packages include debug symbols (_.PDB) on https://symbolsource.org - adding it as a symbol server in Visual Studio can help when determining the cause of an exception from a sink.
