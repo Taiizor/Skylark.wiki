@@ -1,4 +1,14 @@
 ## 1.0.0.9
-
  * Text Extension - Added ([@Taiizor](https://github.com/Taiizor))
  * Fibonacci Helper - Added ([@Taiizor](https://github.com/Taiizor))
+
+## History
+
+### Version 1.0.0.5
+* Major changes have been made.
+* Code improvements have been made.
+* Repo documentation started to be built.
+	* It will be documented in the future.
+
+### Version 1.0.0.4
+* The modular architecture of the library was redesigned.
