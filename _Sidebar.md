@@ -1,7 +1,4 @@
 ## [Home](/Taiizor/Skylark/wiki/Home)
-## [[Home]]
-
-* [[Getting started|Getting-Started]]
 
 ## Skylark wiki
 * [Getting Started](/Taiizor/Skylark/wiki/Getting-Started)
