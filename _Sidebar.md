@@ -9,21 +9,21 @@
 ## Using Skylark
 
 ### Extensions
-* [Cascading Style Sheets](/Taiizor/Skylark/wiki/Cascading-Style-Sheets)
-* [Hypertext Markup Language](/Taiizor/Skylark/wiki/Hypertext-Markup-Language)
-* [JavaScript](/Taiizor/Skylark/wiki/JavaScript)
-* [JavaScript Object Notation](/Taiizor/Skylark/wiki/JavaScript-Object-Notation)
-* [Lottery](/Taiizor/Skylark/wiki/Lottery)
-* [Password](/Taiizor/Skylark/wiki/Password)
-* [Ping](/Taiizor/Skylark/wiki/Ping)
-* [Port](/Taiizor/Skylark/wiki/Port)
 * [Tax](/Taiizor/Skylark/wiki/Tax)
-* [Text](/Taiizor/Skylark/wiki/Text)
 * [Url](/Taiizor/Skylark/wiki/Url)
 * [Web](/Taiizor/Skylark/wiki/Web)
-* [Word](/Taiizor/Skylark/wiki/)
-* [Extensible HyperText Markup Language](/Taiizor/Skylark/wiki/Extensible-HyperText-Markup-Language)
+* [Ping](/Taiizor/Skylark/wiki/Ping)
+* [Port](/Taiizor/Skylark/wiki/Port)
+* [Text](/Taiizor/Skylark/wiki/Text)
+* [Word](/Taiizor/Skylark/wiki/Word)
+* [Lottery](/Taiizor/Skylark/wiki/Lottery)
+* [Password](/Taiizor/Skylark/wiki/Password)
+* [JavaScript](/Taiizor/Skylark/wiki/JavaScript)
+* [Cascading Style Sheets](/Taiizor/Skylark/wiki/Cascading-Style-Sheets)
+* [Hypertext Markup Language](/Taiizor/Skylark/wiki/Hypertext-Markup-Language)
+* [JavaScript Object Notation](/Taiizor/Skylark/wiki/JavaScript-Object-Notation)
 * [Extensible Markup Language](/Taiizor/Skylark/wiki/Extensible-Markup-Language)
+* [Extensible HyperText Markup Language](/Taiizor/Skylark/wiki/Extensible-HyperText-Markup-Language)
 
 ### Helpers
 * [Currency](/Taiizor/Skylark/wiki/Currency)
