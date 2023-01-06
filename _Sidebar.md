@@ -1,7 +1,11 @@
 ## [Home](/Taiizor/Skylark/wiki/Home)
+## [[Home]]
+
+* [[Getting started|Getting-Started]]
 
 ## Skylark wiki
 * [Getting Started](/Taiizor/Skylark/wiki/Getting-Started)
+* [Setting up a new console app](/Taiizor/Skylark/wiki/Getting-Started#example-application)
 * [The Sample Project](/Taiizor/Skylark/wiki/The-Sample-Project)
 * [Configuration](/Taiizor/Skylark/wiki/Configuration)
 
