@@ -19,7 +19,7 @@ Simply place the Skylark DLL into your .NET project and add a reference to it. P
 
 ## Example application
 
-The complete example below shows how you can generate a password with all its parameters.
+The complete example below shows you how to encrypt and decrypt a url address.
 
 **1. Create a new Console Application project**
 
