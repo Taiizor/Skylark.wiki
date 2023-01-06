@@ -23,7 +23,7 @@ The complete example below shows how you can generate a password with all its pa
 
 **1. Create a new Console Application project**
 
-**2. Install the core Skylark package**
+**2. Install the Skylark package**
 
 At a shell prompt in the project directory, type:
 
