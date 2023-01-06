@@ -19,7 +19,7 @@ Simply place the Skylark DLL into your .NET project and add a reference to it. P
 
 ## Example application
 
-The complete example below shows logging in a simple console application, with events sent to the console as well as a date-stamped rolling log file.
+The complete example below shows how you can generate a password with all its parameters.
 
 **1. Create a new Console Application project**
 
