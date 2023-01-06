@@ -20,8 +20,8 @@
 * [Password](/Taiizor/Skylark/wiki/Password)
 * [JavaScript](/Taiizor/Skylark/wiki/JavaScript)
 * [Cascading Style Sheets](/Taiizor/Skylark/wiki/Cascading-Style-Sheets)
-* [Hypertext Markup Language](/Taiizor/Skylark/wiki/Hypertext-Markup-Language)
 * [JavaScript Object Notation](/Taiizor/Skylark/wiki/JavaScript-Object-Notation)
+* [Hypertext Markup Language](/Taiizor/Skylark/wiki/Hypertext-Markup-Language)
 * [Extensible Markup Language](/Taiizor/Skylark/wiki/Extensible-Markup-Language)
 * [Extensible HyperText Markup Language](/Taiizor/Skylark/wiki/Extensible-HyperText-Markup-Language)
 
