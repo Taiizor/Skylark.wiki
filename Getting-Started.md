@@ -44,7 +44,7 @@ using Skylark.Extension;
 
 namespace SkylarkExample
 {
-    class Program
+    internal class Program
     {
         static void Main()
         {
