@@ -57,4 +57,4 @@ namespace SerilogExample
 
 **4. Run the program**
 
-![Skylark Getting Started Example](https://raw.githubusercontent.com/Taiizor/Skylark/develop/.screenshots/abc.def)
+![Skylark Getting Started Example]([[/Images/Getting-Started-Example.png]])
