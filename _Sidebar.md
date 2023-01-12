@@ -15,6 +15,7 @@
 * [Port](/Taiizor/Skylark/wiki/Port)
 * [Text](/Taiizor/Skylark/wiki/Text)
 * [Word](/Taiizor/Skylark/wiki/Word)
+* [Color](/Taiizor/Skylark/wiki/Color)
 * [Lottery](/Taiizor/Skylark/wiki/Lottery)
 * [Password](/Taiizor/Skylark/wiki/Password)
 * [JavaScript](/Taiizor/Skylark/wiki/JavaScript)
