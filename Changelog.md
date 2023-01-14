@@ -1,8 +1,11 @@
+## 2.0.1.4
+ * Unicode Extension - Added ([@Taiizor](https://github.com/Taiizor))
+
+## History
+
 ## 2.0.1.3
  * Hash Extension - Added ([@Taiizor](https://github.com/Taiizor))
  * Cryptology Extension - Revise ([@Taiizor](https://github.com/Taiizor))
-
-## History
 
 ## 2.0.1.2
  * Board Helper - Added ([@Taiizor](https://github.com/Taiizor))

@@ -18,6 +18,7 @@
 * [Word](/Taiizor/Skylark/wiki/Word)
 * [Color](/Taiizor/Skylark/wiki/Color)
 * [Lottery](/Taiizor/Skylark/wiki/Lottery)
+* [Unicode](/Taiizor/Skylark/wiki/Unicode)
 * [Password](/Taiizor/Skylark/wiki/Password)
 * [JavaScript](/Taiizor/Skylark/wiki/JavaScript)
 * [Cryptology](/Taiizor/Skylark/wiki/Cryptology)
