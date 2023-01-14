@@ -26,6 +26,8 @@
 * [Extensible HyperText Markup Language](/Taiizor/Skylark/wiki/Extensible-HyperText-Markup-Language)
 
 ### Helpers
+* [Board](/Taiizor/Skylark/wiki/Board)
+* [Format](/Taiizor/Skylark/wiki/Format)
 * [Currency](/Taiizor/Skylark/wiki/Currency)
 * [Fibonacci](/Taiizor/Skylark/wiki/Fibonacci)
 
