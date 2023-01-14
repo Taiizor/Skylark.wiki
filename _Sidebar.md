@@ -31,6 +31,7 @@
 * [Culture](/Taiizor/Skylark/wiki/Culture)
 * [Currency](/Taiizor/Skylark/wiki/Currency)
 * [Fibonacci](/Taiizor/Skylark/wiki/Fibonacci)
+* [Adaptation](/Taiizor/Skylark/wiki/Adaptation)
 
 ## The community
 * [StackOverflow](https://stackoverflow.com/questions/tagged/skylark)
