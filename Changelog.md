@@ -3,6 +3,7 @@
  * Culture Helper - Added ([@Taiizor](https://github.com/Taiizor))
  * Color Extension - Added ([@Taiizor](https://github.com/Taiizor))
  * Adaptation Helper - Added ([@Taiizor](https://github.com/Taiizor))
+ * Cryptology Extension - Added ([@Taiizor](https://github.com/Taiizor))
 
 ## History
 

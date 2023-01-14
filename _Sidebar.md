@@ -18,6 +18,7 @@
 * [Color](/Taiizor/Skylark/wiki/Color)
 * [Lottery](/Taiizor/Skylark/wiki/Lottery)
 * [Password](/Taiizor/Skylark/wiki/Password)
+* [Cryptology](/Taiizor/Skylark/wiki/Cryptology)
 * [JavaScript](/Taiizor/Skylark/wiki/JavaScript)
 * [Cascading Style Sheets](/Taiizor/Skylark/wiki/Cascading-Style-Sheets)
 * [JavaScript Object Notation](/Taiizor/Skylark/wiki/JavaScript-Object-Notation)
