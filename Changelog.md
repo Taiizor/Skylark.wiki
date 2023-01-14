@@ -1,10 +1,13 @@
+## 2.0.1.2
+ * Color Extension - Added ([@Taiizor](https://github.com/Taiizor))
+
+## History
+
 ## 1.0.1.0
  * Password Extension | Meter - Added ([@Taiizor](https://github.com/Taiizor))
  * Word Extension | List & Paragraph - Bug Fix ([@Taiizor](https://github.com/Taiizor))
 
-## History
-
-##$ 1.0.0.9
+## 1.0.0.9
  * Text Extension - Added ([@Taiizor](https://github.com/Taiizor))
  * Fibonacci Helper - Added ([@Taiizor](https://github.com/Taiizor))
 
