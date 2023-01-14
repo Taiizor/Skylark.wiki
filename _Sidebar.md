@@ -14,6 +14,7 @@
 * [Ping](/Taiizor/Skylark/wiki/Ping)
 * [Port](/Taiizor/Skylark/wiki/Port)
 * [Text](/Taiizor/Skylark/wiki/Text)
+* [Hash](/Taiizor/Skylark/wiki/Hash)
 * [Word](/Taiizor/Skylark/wiki/Word)
 * [Color](/Taiizor/Skylark/wiki/Color)
 * [Lottery](/Taiizor/Skylark/wiki/Lottery)
