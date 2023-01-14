@@ -1,5 +1,6 @@
 ## 2.0.1.2
  * Board Helper - Added ([@Taiizor](https://github.com/Taiizor))
+ * Culture Helper - Added ([@Taiizor](https://github.com/Taiizor))
  * Color Extension - Added ([@Taiizor](https://github.com/Taiizor))
 
 ## History
