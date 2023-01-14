@@ -1,11 +1,15 @@
+## 2.0.1.3
+ * Hash Extension - Added ([@Taiizor](https://github.com/Taiizor))
+ * Cryptology Extension - Revise ([@Taiizor](https://github.com/Taiizor))
+
+## History
+
 ## 2.0.1.2
  * Board Helper - Added ([@Taiizor](https://github.com/Taiizor))
  * Culture Helper - Added ([@Taiizor](https://github.com/Taiizor))
  * Color Extension - Added ([@Taiizor](https://github.com/Taiizor))
  * Adaptation Helper - Added ([@Taiizor](https://github.com/Taiizor))
  * Cryptology Extension - Added ([@Taiizor](https://github.com/Taiizor))
-
-## History
 
 ## 1.0.1.0
  * Password Extension | Meter - Added ([@Taiizor](https://github.com/Taiizor))
