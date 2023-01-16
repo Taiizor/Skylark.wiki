@@ -30,6 +30,7 @@
 * [Extensible HyperText Markup Language](/Taiizor/Skylark/wiki/Extensible-HyperText-Markup-Language)
 
 ### Helpers
+* [Force](/Taiizor/Skylark/wiki/Force)
 * [Board](/Taiizor/Skylark/wiki/Board)
 * [Format](/Taiizor/Skylark/wiki/Format)
 * [Culture](/Taiizor/Skylark/wiki/Culture)

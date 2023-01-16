@@ -1,7 +1,11 @@
-## 2.0.1.5
- * Speed Extension - Added ([@Taiizor](https://github.com/Taiizor))
+## 2.0.1.6
+ * Force Helper - Added ([@Taiizor](https://github.com/Taiizor))
+ * Text Extension | Reverse - Added ([@Taiizor](https://github.com/Taiizor))
 
 ## History
+
+## 2.0.1.5
+ * Speed Extension - Added ([@Taiizor](https://github.com/Taiizor))
 
 ## 2.0.1.4
  * Unicode Extension - Added ([@Taiizor](https://github.com/Taiizor))
