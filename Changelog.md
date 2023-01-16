@@ -1,8 +1,11 @@
+## 2.0.1.7
+ * Temperature Extension - Added ([@Taiizor](https://github.com/Taiizor))
+
+## History
+
 ## 2.0.1.6
  * Step Helper - Added ([@Taiizor](https://github.com/Taiizor))
  * Text Extension | Reverse - Added ([@Taiizor](https://github.com/Taiizor))
-
-## History
 
 ## 2.0.1.5
  * Speed Extension - Added ([@Taiizor](https://github.com/Taiizor))
