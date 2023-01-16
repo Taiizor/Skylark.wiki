@@ -17,6 +17,7 @@
 * [Hash](/Taiizor/Skylark/wiki/Hash)
 * [Word](/Taiizor/Skylark/wiki/Word)
 * [Color](/Taiizor/Skylark/wiki/Color)
+* [Speed](/Taiizor/Skylark/wiki/Speed)
 * [Lottery](/Taiizor/Skylark/wiki/Lottery)
 * [Unicode](/Taiizor/Skylark/wiki/Unicode)
 * [Password](/Taiizor/Skylark/wiki/Password)
