@@ -33,8 +33,8 @@
 ### Helpers
 * [Board](/Taiizor/Skylark/wiki/Board)
 * [Format](/Taiizor/Skylark/wiki/Format)
-* [Numeric](/Taiizor/Skylark/wiki/Numeric)
 * [Culture](/Taiizor/Skylark/wiki/Culture)
+* [Numeric](/Taiizor/Skylark/wiki/Numeric)
 * [Currency](/Taiizor/Skylark/wiki/Currency)
 * [Fibonacci](/Taiizor/Skylark/wiki/Fibonacci)
 
