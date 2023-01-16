@@ -1,4 +1,6 @@
 ## 2.0.1.8
+ * Step Helper - Removed ([@Taiizor](https://github.com/Taiizor))
+ * Numeric Helper - Added ([@Taiizor](https://github.com/Taiizor))
  * Temperature Extension | Symbol - Added ([@Taiizor](https://github.com/Taiizor))
 
 ## History
