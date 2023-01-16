@@ -31,9 +31,9 @@
 * [Extensible HyperText Markup Language](/Taiizor/Skylark/wiki/Extensible-HyperText-Markup-Language)
 
 ### Helpers
-* [Step](/Taiizor/Skylark/wiki/Step)
 * [Board](/Taiizor/Skylark/wiki/Board)
 * [Format](/Taiizor/Skylark/wiki/Format)
+* [Numeric](/Taiizor/Skylark/wiki/Numeric)
 * [Culture](/Taiizor/Skylark/wiki/Culture)
 * [Currency](/Taiizor/Skylark/wiki/Currency)
 * [Fibonacci](/Taiizor/Skylark/wiki/Fibonacci)
