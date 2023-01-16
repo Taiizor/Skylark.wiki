@@ -1,5 +1,5 @@
 ## 2.0.1.8
- * Temperature Helper - Added ([@Taiizor](https://github.com/Taiizor))
+ * Temperature Extension | KelvinSymbol & CelsiusSymbol & RankineSymbol & ReaumurSymbol & FahrenheitSymbol - Added ([@Taiizor](https://github.com/Taiizor))
 
 ## History
 
