@@ -1,5 +1,5 @@
 ## 2.0.1.6
- * Force Helper - Added ([@Taiizor](https://github.com/Taiizor))
+ * Step Helper - Added ([@Taiizor](https://github.com/Taiizor))
  * Text Extension | Reverse - Added ([@Taiizor](https://github.com/Taiizor))
 
 ## History
