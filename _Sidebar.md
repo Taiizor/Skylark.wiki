@@ -23,6 +23,7 @@
 * [Password](/Taiizor/Skylark/wiki/Password)
 * [JavaScript](/Taiizor/Skylark/wiki/JavaScript)
 * [Cryptology](/Taiizor/Skylark/wiki/Cryptology)
+* [Typography](/Taiizor/Skylark/wiki/Typography)
 * [Temperature](/Taiizor/Skylark/wiki/Temperature)
 * [Cascading Style Sheets](/Taiizor/Skylark/wiki/Cascading-Style-Sheets)
 * [JavaScript Object Notation](/Taiizor/Skylark/wiki/JavaScript-Object-Notation)
