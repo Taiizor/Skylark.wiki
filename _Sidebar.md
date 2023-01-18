@@ -1,4 +1,4 @@
-# [Home](/Taiizor/Skylark/wiki)
+# [Skylark home](/Taiizor/Skylark/wiki)
 
 ## Skylark wiki
 * [Getting Started](/Taiizor/Skylark/wiki/Getting-Started)
