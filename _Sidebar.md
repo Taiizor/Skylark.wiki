@@ -55,5 +55,6 @@
 * [Repository Structure](/Taiizor/Skylark/wiki/Repository-Structure)
 * [What is new in Skylark](/Taiizor/Skylark/wiki/Whats-New)
 
-### [Roadmap](/Taiizor/Skylark/wiki/Roadmap)
-### [FAQ](/Taiizor/Skylark/wiki/FAQ)
+## Other
+* [FAQ](/Taiizor/Skylark/wiki/FAQ)
+* [Roadmap](/Taiizor/Skylark/wiki/Roadmap)
