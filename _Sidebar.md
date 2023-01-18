@@ -4,6 +4,7 @@
 * [Getting Started](/Taiizor/Skylark/wiki/Getting-Started)
 * [Setting up a new console app](/Taiizor/Skylark/wiki/Getting-Started#example-application)
 * [The Sample Project](/Taiizor/Skylark/wiki/The-Sample-Project)
+* [Repository Structure](/Taiizor/Skylark/wiki/Repository-Structure)
 
 ## Using Skylark
 
@@ -49,7 +50,6 @@
 ## Releases
 * [NuGet](https://www.nuget.org/packages/Skylark)
 * [Changelog](/Taiizor/Skylark/wiki/Changelog)
-* [Repository Structure](/Taiizor/Skylark/wiki/Repository-Structure)
 * [What is new in Skylark](/Taiizor/Skylark/wiki/Whats-New)
 
 ### [Roadmap](/Taiizor/Skylark/wiki/Roadmap)
