@@ -1,46 +1,49 @@
-## Version 2.0.1.9
- * Time Extension - Added ([@Taiizor](https://github.com/Taiizor))
- * Storage Extension - Added ([@Taiizor](https://github.com/Taiizor))
+## Version 2.0.2.1
+* Adaptation Helper - Added ([@Taiizor](https://github.com/Taiizor))
 
 ## Version History
 
+### Version 2.0.1.9
+* Time Extension - Added ([@Taiizor](https://github.com/Taiizor))
+* Storage Extension - Added ([@Taiizor](https://github.com/Taiizor))
+
 ### Version 2.0.1.8
- * Step Helper - Removed ([@Taiizor](https://github.com/Taiizor))
- * Numeric Helper - Added ([@Taiizor](https://github.com/Taiizor))
- * Typography Extension - Added ([@Taiizor](https://github.com/Taiizor))
- * Temperature Extension | Symbol - Added ([@Taiizor](https://github.com/Taiizor))
+* Step Helper - Removed ([@Taiizor](https://github.com/Taiizor))
+* Numeric Helper - Added ([@Taiizor](https://github.com/Taiizor))
+* Typography Extension - Added ([@Taiizor](https://github.com/Taiizor))
+* Temperature Extension | Symbol - Added ([@Taiizor](https://github.com/Taiizor))
 
 ### Version 2.0.1.7
- * Temperature Extension - Added ([@Taiizor](https://github.com/Taiizor))
+* Temperature Extension - Added ([@Taiizor](https://github.com/Taiizor))
 
 ### Version 2.0.1.6
- * Step Helper - Added ([@Taiizor](https://github.com/Taiizor))
- * Text Extension | Reverse - Added ([@Taiizor](https://github.com/Taiizor))
+* Step Helper - Added ([@Taiizor](https://github.com/Taiizor))
+* Text Extension | Reverse - Added ([@Taiizor](https://github.com/Taiizor))
 
 ### Version 2.0.1.5
- * Speed Extension - Added ([@Taiizor](https://github.com/Taiizor))
+* Speed Extension - Added ([@Taiizor](https://github.com/Taiizor))
 
 ### Version 2.0.1.4
- * Unicode Extension - Added ([@Taiizor](https://github.com/Taiizor))
+* Unicode Extension - Added ([@Taiizor](https://github.com/Taiizor))
 
 ### Version 2.0.1.3
- * Hash Extension - Added ([@Taiizor](https://github.com/Taiizor))
- * Cryptology Extension - Revise ([@Taiizor](https://github.com/Taiizor))
+* Hash Extension - Added ([@Taiizor](https://github.com/Taiizor))
+* Cryptology Extension - Revise ([@Taiizor](https://github.com/Taiizor))
 
 ### Version 2.0.1.2
- * Board Helper - Added ([@Taiizor](https://github.com/Taiizor))
- * Culture Helper - Added ([@Taiizor](https://github.com/Taiizor))
- * Color Extension - Added ([@Taiizor](https://github.com/Taiizor))
- * Adaptation Helper - Added ([@Taiizor](https://github.com/Taiizor))
- * Cryptology Extension - Added ([@Taiizor](https://github.com/Taiizor))
+* Board Helper - Added ([@Taiizor](https://github.com/Taiizor))
+* Culture Helper - Added ([@Taiizor](https://github.com/Taiizor))
+* Color Extension - Added ([@Taiizor](https://github.com/Taiizor))
+* Adaptation Helper - Added ([@Taiizor](https://github.com/Taiizor))
+* Cryptology Extension - Added ([@Taiizor](https://github.com/Taiizor))
 
 ### Version 1.0.1.0
- * Password Extension | Meter - Added ([@Taiizor](https://github.com/Taiizor))
- * Word Extension | List & Paragraph - Bug Fix ([@Taiizor](https://github.com/Taiizor))
+* Password Extension | Meter - Added ([@Taiizor](https://github.com/Taiizor))
+* Word Extension | List & Paragraph - Bug Fix ([@Taiizor](https://github.com/Taiizor))
 
 ### Version 1.0.0.9
- * Text Extension - Added ([@Taiizor](https://github.com/Taiizor))
- * Fibonacci Helper - Added ([@Taiizor](https://github.com/Taiizor))
+* Text Extension - Added ([@Taiizor](https://github.com/Taiizor))
+* Fibonacci Helper - Added ([@Taiizor](https://github.com/Taiizor))
 
 ### Version 1.0.0.5
 * Major changes have been made.
