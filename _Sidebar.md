@@ -52,8 +52,8 @@
 ## Releases
 * [NuGet](https://www.nuget.org/packages/Skylark)
 * [Changelog](/Taiizor/Skylark/wiki/Changelog)
-* [What is new in Skylark](/Taiizor/Skylark/wiki/Whats-New)
 * [Repository Structure](/Taiizor/Skylark/wiki/Repository-Structure)
+* [What is new in Skylark](/Taiizor/Skylark/wiki/Whats-New)
 
 ### [Roadmap](/Taiizor/Skylark/wiki/Roadmap)
 ### [FAQ](/Taiizor/Skylark/wiki/FAQ)
