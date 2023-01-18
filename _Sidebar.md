@@ -4,9 +4,13 @@
 * [Getting Started](/Taiizor/Skylark/wiki/Getting-Started)
 * [Setting up a new console app](/Taiizor/Skylark/wiki/Getting-Started#example-application)
 * [The Sample Project](/Taiizor/Skylark/wiki/The-Sample-Project)
-* [Repository Structure](/Taiizor/Skylark/wiki/Repository-Structure)
 
 ## Using Skylark
+
+### Digging deeper
+
+* [[Debugging and diagnostics|Debugging-and-Diagnostics]]
+* [Debugging and diagnostics](/Taiizor/Skylark/wiki/Debugging-and-Diagnostics)
 
 ### Extensions
 * [Tax](/Taiizor/Skylark/wiki/Tax)
@@ -51,6 +55,7 @@
 * [NuGet](https://www.nuget.org/packages/Skylark)
 * [Changelog](/Taiizor/Skylark/wiki/Changelog)
 * [What is new in Skylark](/Taiizor/Skylark/wiki/Whats-New)
+* [Repository Structure](/Taiizor/Skylark/wiki/Repository-Structure)
 
 ### [Roadmap](/Taiizor/Skylark/wiki/Roadmap)
 ### [FAQ](/Taiizor/Skylark/wiki/FAQ)
