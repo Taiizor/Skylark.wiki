@@ -46,8 +46,8 @@
 * [Adaptation](/Taiizor/Skylark/wiki/Adaptation)
 
 ## The community
-* [StackOverflow](https://stackoverflow.com/questions/tagged/skylark)
 * [Discord](https://discord.gg/nxG977byXb)
+* [StackOverflow](https://stackoverflow.com/questions/tagged/skylark)
 
 ## Releases
 * [NuGet](https://www.nuget.org/packages/Skylark)
