@@ -8,8 +8,6 @@
 ## Using Skylark
 
 ### Digging deeper
-
-* [[Debugging and diagnostics|Debugging-and-Diagnostics]]
 * [Debugging and diagnostics](/Taiizor/Skylark/wiki/Debugging-and-Diagnostics)
 
 ### Extensions
