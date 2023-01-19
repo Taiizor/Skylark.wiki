@@ -1,7 +1,10 @@
 ## Version 2.0.2.1
-* Adaptation Helper - Added ([@Taiizor](https://github.com/Taiizor))
+
 
 ## Version History
+
+### Version 2.0.2.0
+* Adaptation Helper - Added ([@Taiizor](https://github.com/Taiizor))
 
 ### Version 2.0.1.9
 * Time Extension - Added ([@Taiizor](https://github.com/Taiizor))
