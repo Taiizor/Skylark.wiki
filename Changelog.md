@@ -1,5 +1,6 @@
 ## Version 2.0.2.1
-
+* Time Extension | Convert & AutoConvert - Bug Fix ([@Taiizor](https://github.com/Taiizor))
+* Storage Extension | Convert & AutoConvert - Bug Fix ([@Taiizor](https://github.com/Taiizor))
 
 ## Version History
 
