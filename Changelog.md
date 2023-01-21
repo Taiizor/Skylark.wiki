@@ -1,8 +1,11 @@
-## Version 2.0.2.1
-* Time Extension | Convert & AutoConvert - Bug Fix ([@Taiizor](https://github.com/Taiizor))
-* Storage Extension | Convert & AutoConvert - Bug Fix ([@Taiizor](https://github.com/Taiizor))
+## Version 2.0.2.2
+* Numeric Helper | Decimal - Added ([@Taiizor](https://github.com/Taiizor))
 
 ## Version History
+
+### Version 2.0.2.1
+* Time Extension | Convert & AutoConvert - Bug Fix ([@Taiizor](https://github.com/Taiizor))
+* Storage Extension | Convert & AutoConvert - Bug Fix ([@Taiizor](https://github.com/Taiizor))
 
 ### Version 2.0.2.0
 * Adaptation Helper - Added ([@Taiizor](https://github.com/Taiizor))
