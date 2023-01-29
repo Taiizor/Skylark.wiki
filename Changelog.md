@@ -1,7 +1,11 @@
-## Version 2.0.2.4
-* Numeric Helper | Numeral - Revise ([@Taiizor](https://github.com/Taiizor))
+## Version 2.0.2.5
+* Time Extension | AutoConvert - Revise ([@Taiizor](https://github.com/Taiizor))
+* Storage Extension | AutoConvert - Revise ([@Taiizor](https://github.com/Taiizor))
 
 ## Version History
+
+## Version 2.0.2.4
+* Numeric Helper | Numeral - Revise ([@Taiizor](https://github.com/Taiizor))
 
 ### Version 2.0.2.3
 * Text Extension | Cut - Added ([@Taiizor](https://github.com/Taiizor))
