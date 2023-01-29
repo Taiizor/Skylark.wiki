@@ -1,6 +1,6 @@
 ## Version 2.0.2.5
 * Time Extension | AutoConvert - Revise ([@Taiizor](https://github.com/Taiizor))
-* Storage Extension | AutoConvert - Revise ([@Taiizor](https://github.com/Taiizor))
+* Storage Extension | Convert & AutoConvert - Revise ([@Taiizor](https://github.com/Taiizor))
 
 ## Version History
 
