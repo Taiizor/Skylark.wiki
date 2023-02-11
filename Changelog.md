@@ -1,10 +1,14 @@
-## Version 2.0.2.5
-* Time Extension | AutoConvert - Revise ([@Taiizor](https://github.com/Taiizor))
-* Storage Extension | Convert & AutoConvert - Revise ([@Taiizor](https://github.com/Taiizor))
+## Version 2.0.2.6
+* All Helper | Async - Added ([@Taiizor](https://github.com/Taiizor))
+* All Extension | Async - Added ([@Taiizor](https://github.com/Taiizor))
 
 ## Version History
 
-## Version 2.0.2.4
+### Version 2.0.2.5
+* Time Extension | AutoConvert - Revise ([@Taiizor](https://github.com/Taiizor))
+* Storage Extension | Convert & AutoConvert - Revise ([@Taiizor](https://github.com/Taiizor))
+
+### Version 2.0.2.4
 * Numeric Helper | Numeral - Revise ([@Taiizor](https://github.com/Taiizor))
 
 ### Version 2.0.2.3
