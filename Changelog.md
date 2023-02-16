@@ -2,6 +2,7 @@
 * Skymath Helper - Added ([@Grovre](https://github.com/Grovre))
 * Colorise Helper - Added ([@Grovre](https://github.com/Grovre))
 * Numeric Helper | Numeral - Revise ([@Grovre](https://github.com/Grovre))
+* Ping Extension | Scan & ScanMultiple - Revise ([@Grovre](https://github.com/Grovre))
 
 ## Version History
 
