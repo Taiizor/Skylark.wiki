@@ -40,7 +40,7 @@ dotnet add package Skylark
 **3. Add the following code to `Program.cs`**
 
 ```csharp
-using Skylark.Extension;
+using Skylark.Extension.Url;
 
 namespace SkylarkExample
 {
