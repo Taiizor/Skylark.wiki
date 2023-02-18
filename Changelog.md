@@ -1,10 +1,12 @@
-## Version 2.0.2.8
-* Skymath Helper - Added ([@Grovre](https://github.com/Grovre))
-* Colorise Helper - Added ([@Grovre](https://github.com/Grovre))
-* Numeric Helper | Numeral - Revise ([@Grovre](https://github.com/Grovre))
-* Ping Extension | Scan & ScanMultiple - Revise ([@Grovre](https://github.com/Grovre))
+## Version 2.0.2.9
+* All Helper - Revise ([@Grovre](https://github.com/Grovre))
+* All Extension | Revise ([@Grovre](https://github.com/Grovre))
 
 ## Version History
+
+### Version 2.0.2.8
+* Colorise Helper - Added ([@Grovre](https://github.com/Grovre))
+* Numeric Helper | Revise ([@Grovre](https://github.com/Grovre))
 
 ## Version 2.0.2.7
 * All Helper | Async - Revise ([@Taiizor](https://github.com/Taiizor))
