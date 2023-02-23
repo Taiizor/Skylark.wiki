@@ -1,6 +1,6 @@
 ## Version 2.0.3.1
-* Web Extension | Similar - Removed ([@Taiizor](https://github.com/Taiizor))
 * Web Extension | Similarity - Added ([@Taiizor](https://github.com/Taiizor))
+* Web Extension | Similar - Removed ([@Taiizor](https://github.com/Taiizor))
 * Password Extension | Similarity - Added ([@Taiizor](https://github.com/Taiizor))
 
 ## Version History
