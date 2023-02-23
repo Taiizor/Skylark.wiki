@@ -42,6 +42,7 @@
 * [Culture](/Taiizor/Skylark/wiki/Culture)
 * [Numeric](/Taiizor/Skylark/wiki/Numeric)
 * [Currency](/Taiizor/Skylark/wiki/Currency)
+* [Colorise](/Taiizor/Skylark/wiki/Colorise)
 * [Fibonacci](/Taiizor/Skylark/wiki/Fibonacci)
 * [Adaptation](/Taiizor/Skylark/wiki/Adaptation)
 
