@@ -1,7 +1,12 @@
-## Version 2.0.3.0
-* Update SDK - .NET 8 ([@Taiizor](https://github.com/Taiizor))
+## Version 2.0.3.1
+* Web Extension | Similar - Removed ([@Taiizor](https://github.com/Taiizor))
+* Web Extension | Similarity - Added ([@Taiizor](https://github.com/Taiizor))
+* Password Extension | Similarity - Added ([@Taiizor](https://github.com/Taiizor))
 
 ## Version History
+
+### Version 2.0.3.0
+* Update SDK - .NET 8 ([@Taiizor](https://github.com/Taiizor))
 
 ### Version 2.0.2.9
 * All Helper - Revise ([@Grovre](https://github.com/Grovre))
