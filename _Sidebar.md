@@ -38,6 +38,7 @@
 
 ### Helpers
 * [Board](/Taiizor/Skylark/wiki/Board)
+* [Length](/Taiizor/Skylark/wiki/Length)
 * [Format](/Taiizor/Skylark/wiki/Format)
 * [Culture](/Taiizor/Skylark/wiki/Culture)
 * [Colorise](/Taiizor/Skylark/wiki/Colorise)
