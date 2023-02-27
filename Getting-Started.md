@@ -6,12 +6,12 @@ Skylark is distributed via Microsofts package manager [NuGet](https://www.nuget.
 #### Using NuGet
 By Package Manager (PM): 
 ```sh 
-Install-Package Skylark.Standard
+Install-Package Skylark
 ```
 
 By .NET CLI: 
 ```sh 
-dotnet add package Skylark.Standard
+dotnet add package Skylark
 ```
 
 #### As DLL
