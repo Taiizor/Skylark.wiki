@@ -1,18 +1,16 @@
 ## So how do I start?
 
 ### Installation
-Skylark is distributed via Microsofts package manager [NuGet](https://www.nuget.org). We refer to [this page](https://docs.microsoft.com/en-gb/nuget) for detailed descriptions on how to get started/use NuGet. Here is a link to the [Skylark NuGet package](https://www.nuget.org/packages/Skylark).
+Skylark is distributed via Microsofts package manager [NuGet](https://www.nuget.org). We refer to [this page](https://docs.microsoft.com/en-gb/nuget) for detailed descriptions on how to get started/use NuGet. Here is a link to the [Skylark NuGet package](https://www.nuget.org/packages/Skylark.Standard).
 
 #### Using NuGet
 By Package Manager (PM): 
 ```sh 
-Install-Package Skylark
 Install-Package Skylark.Standard
 ```
 
 By .NET CLI: 
 ```sh 
-dotnet add package Skylark
 dotnet add package Skylark.Standard
 ```
 
@@ -31,13 +29,11 @@ At a shell prompt in the project directory, type:
 
 By Package Manager (PM): 
 ```sh 
-Install-Package Skylark
 Install-Package Skylark.Standard
 ```
 
 By .NET CLI: 
 ```sh 
-dotnet add package Skylark
 dotnet add package Skylark.Standard
 ```
 
