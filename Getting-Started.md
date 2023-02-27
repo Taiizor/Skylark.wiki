@@ -7,11 +7,13 @@ Skylark is distributed via Microsofts package manager [NuGet](https://www.nuget.
 By Package Manager (PM): 
 ```sh 
 Install-Package Skylark
+Install-Package Skylark.Standard
 ```
 
 By .NET CLI: 
 ```sh 
 dotnet add package Skylark
+dotnet add package Skylark.Standard
 ```
 
 #### As DLL
@@ -30,17 +32,19 @@ At a shell prompt in the project directory, type:
 By Package Manager (PM): 
 ```sh 
 Install-Package Skylark
+Install-Package Skylark.Standard
 ```
 
 By .NET CLI: 
 ```sh 
 dotnet add package Skylark
+dotnet add package Skylark.Standard
 ```
 
 **3. Add the following code to `Program.cs`**
 
 ```csharp
-using Skylark.Extension.Url;
+using Skylark.Standard.Extension.Url;
 
 namespace SkylarkExample
 {
