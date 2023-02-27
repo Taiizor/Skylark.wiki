@@ -62,4 +62,4 @@ namespace SkylarkExample
 
 **4. Run the program**
 
-![Skylark Getting Started Example](/Taiizor/Skylark/wiki/Images/Getting-Started-Example.png)
+![Skylark Getting Started Example](/Taiizor/Skylark/wiki/Images/Getting-Started-Example.png?v=1)
