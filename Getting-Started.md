@@ -44,6 +44,8 @@ using Skylark.Standard.Extension.Url;
 
 namespace SkylarkExample
 {
+    private const string Url = "https://www.google.com/search?q=Taiizor+Skylark";
+
     internal class Program
     {
         static void Main()
