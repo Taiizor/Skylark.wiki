@@ -52,6 +52,7 @@
 * [Colorise](/Taiizor/Skylark/wiki/Colorise)
     * [ToBlend](/Taiizor/Skylark/wiki/Colorise#ToBlend)
     * [ToBlendAsync](/Taiizor/Skylark/wiki/Colorise#ToBlendAsync)
+    * [BlendToAvg](/Taiizor/Skylark/wiki/Colorise#BlendToAvg)
 * [Numeric](/Taiizor/Skylark/wiki/Numeric)
 * [Currency](/Taiizor/Skylark/wiki/Currency)
 * [Fibonacci](/Taiizor/Skylark/wiki/Fibonacci)
