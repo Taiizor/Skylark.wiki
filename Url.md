@@ -95,8 +95,8 @@ Console.WriteLine(decodedUrl); // Output: "https://www.example.com/search?q=skyl
 <p>The decoded URL.</p>
 <h4>Code Example</h4>
 <pre><code>string encodedUrl = "https%3A%2F%2Fwww.example.com%2Fsearch%3Fq%3Dskylark";
-string url = await UrlExtension.DecodeAsync(encodedUrl);
-Console.WriteLine(url); // Output: "https://www.example.com/search?q=skylark"</code></pre>
+string decodedUrl = await UrlExtension.DecodeAsync(encodedUrl);
+Console.WriteLine(decodedUrl); // Output: "https://www.example.com/search?q=skylark"</code></pre>
 
 
 
