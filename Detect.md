@@ -104,7 +104,7 @@
 <h2>Example Usage</h2>
 <p>The following example demonstrates how to use the <code>Detect</code> class to determine the decimal separator character and corresponding enumeration value in the current culture: </p>
 <pre>
-	<code>using Skylark.Helper;
+<code>using Skylark.Helper;
 using Skylark.Enum;
 
 class Program
