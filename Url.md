@@ -75,8 +75,6 @@ string encodedUrl = "https%3A%2F%2Fwww.example.com%2Fsearch%3Fq%3Dskylark";
 string decodedUrl = UrlExtension.Decode(encodedUrl);
 Console.WriteLine(decodedUrl); // Output: "https://www.example.com/search?q=skylark"
 </code></pre>
-
-
 <h1>UrlExtension Class - Skylark.Standard.Helper Namespace</h1>
 <p><code>Skylark.Standard.Extension.Url</code> isim alanı altında bulunan <code>UrlExtension</code> sınıfı, URL kodlama ve çözme işlemleri için genişletme yöntemleri sağlar.</p>
 <h2>Kod Örnekleri</h2>
