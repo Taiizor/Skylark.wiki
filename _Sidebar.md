@@ -46,6 +46,8 @@
     * [PasteAsync](/Taiizor/Skylark/wiki/Board#PasteAsync)
 * [Detect](/Taiizor/Skylark/wiki/Detect)
     * [Methods](/Taiizor/Skylark/wiki/Detect#Methods)
+    * [Fields](/Taiizor/Skylark/wiki/Detect#Fields)
+    * [DetectType Enumeration](/Taiizor/Skylark/wiki/Detect#DetectType-Enumeration)
 * [Length](/Taiizor/Skylark/wiki/Length)
     * [Methods](/Taiizor/Skylark/wiki/Length#Methods)
     * [Text](/Taiizor/Skylark/wiki/Length#Text)
