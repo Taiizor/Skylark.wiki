@@ -94,6 +94,7 @@
     * [LongAsync Method](/Taiizor/Skylark/wiki/Fibonacci#LongAsync-Method)
 * [Converter](/Taiizor/Skylark/wiki/Converter)
     * [Methods](/Taiizor/Skylark/wiki/Converter#Methods)
+    * [Example Usage](/Taiizor/Skylark/wiki/Converter#Example-Usage)
 * [Adaptation](/Taiizor/Skylark/wiki/Adaptation)
     * [Methods](/Taiizor/Skylark/wiki/Adaptation#Methods)
     * [Example Usage](/Taiizor/Skylark/wiki/Adaptation#Example-Usage)
