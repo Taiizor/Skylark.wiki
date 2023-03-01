@@ -74,6 +74,30 @@ Console.WriteLine(encodedUrl); // Output: "https%3A%2F%2Fwww.example.com%2Fsearc
 string decodedUrl = UrlExtension.Decode(encodedUrl);
 Console.WriteLine(decodedUrl); // Output: "https://www.example.com/search?q=skylark"
 </code></pre>
+<h3><code>DecodeAsync(string Url = MUUM.Url)</code></h3>
+<p>Decodes the specified URL asynchronously.</p>
+<h4>Parameters</h4>
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><code>Url</code></td>
+            <td>The version of the URL to be decoded. The default value is the <code>Skylark.Standard.Manage.Url.UrlManage.Url</code> constant.</td>
+        </tr>
+    </tbody>
+</table>
+<h4>Return Value</h4>
+<p>The decoded URL.</p>
+<h4>Code Example</h4>
+<pre><code>string encodedUrl = "https%3A%2F%2Fwww.example.com%2Fsearch%3Fq%3Dskylark";
+string url = UrlExtension.DecodeAsync(encodedUrl).GetAwaiter().GetResult();
+Console.WriteLine(url); // Output: "https://www.example.com/search?q=skylark"
+</code></pre>
 
 
 
