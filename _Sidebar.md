@@ -92,11 +92,11 @@
     * [IntAsync Method](/Taiizor/Skylark/wiki/Fibonacci#IntAsync-Method)
     * [Long Method](/Taiizor/Skylark/wiki/Fibonacci#Long-Method)
     * [LongAsync Method](/Taiizor/Skylark/wiki/Fibonacci#LongAsync-Method)
+* [Converter](/Taiizor/Skylark/wiki/Converter)
+    * [Methods](/Taiizor/Skylark/wiki/Converter#Methods)
 * [Adaptation](/Taiizor/Skylark/wiki/Adaptation)
     * [Methods](/Taiizor/Skylark/wiki/Adaptation#Methods)
     * [Example Usage](/Taiizor/Skylark/wiki/Adaptation#Example-Usage)
-* [Converter](/Taiizor/Skylark/wiki/Converter)
-    * [Methods](/Taiizor/Skylark/wiki/Converter#Methods)
 
 ## The community
 * [Discord](https://discord.gg/nxG977byXb)
