@@ -40,7 +40,7 @@ using Skylark.Standard.Helper;</code></pre>
 <pre><code>int[] fibonacciNumbers = Fibonacci.Int(10);
 foreach (int number in fibonacciNumbers)
 {
-Console.Write(number + " ");
+    Console.Write(number + " ");
 }
 // Output: 0 1 1 2 3 5 8 13 21 34 </code></pre>
 <h3>IntAsync Method</h3>
