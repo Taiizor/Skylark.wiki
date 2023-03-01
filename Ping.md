@@ -1,50 +1,64 @@
-<h1>PingExtension Sınıfı</h1>
+<!DOCTYPE html>
+<html>
+<head>
+	<title>PingExtension Class</title>
+</head>
+<body>
+	<h1>PingExtension Class</h1>
+	<p>The PingExtension class provides extension methods for sending ping requests and receiving ping replies.</p>
 
-<p><em>PingExtension</em> sınıfı, bir IP adresine ping atmak için kullanılan yöntemler sağlar.</p>
+	<h2>Namespace:</h2>
+	<p><code>Skylark.Standard.Extension.Ping</code></p>
 
-<h2>Kullanım</h2>
+	<h2>Assembly:</h2>
+	<p><code>Skylark.Standard.dll</code></p>
 
-<p>Öncelikle, <code>PingExtension</code> sınıfını kullanmak için, aşağıdaki adımları izleyin:</p>
+	<h2>Syntax:</h2>
+	<pre><code>public static class PingExtension</code></pre>
 
-<ol>
-  <li><code>PingExtension</code> sınıfını kullanacağınız C# dosyanıza ekleyin.</li>
-  <li><code>PingExtension.Send()</code> yöntemini çağırarak ping işlemini gerçekleştirin.</li>
-  <li>Sonucu değerlendirin.</li>
-</ol>
+	<h2>Methods:</h2>
 
-<h2>Yöntemler</h2>
+	<h3>Send Method</h3>
+	<p>Sends a ping request to the specified address and returns a <code>PingSendStruct</code> object containing the results.</p>
 
-<h3><code>public static SPPSS Send(string Address = MPM.Address, int Timeout = MPM.Timeout, int Ttl = MPM.Ttl, bool Fragment = MPM.Fragment)</code></h3>
+	<h4>Parameters:</h4>
+	<ul>
+		<li><code>Address</code>: Optional. The IP address or hostname of the destination. Default is <code>PingManage.Address</code>.</li>
+		<li><code>Timeout</code>: Optional. The maximum time, in milliseconds, to wait for a reply. Default is <code>PingManage.Timeout</code>.</li>
+		<li><code>Ttl</code>: Optional. The Time-to-Live value for the ping request. Default is <code>PingManage.Ttl</code>.</li>
+		<li><code>Fragment</code>: Optional. Specifies whether the ping packet should be fragmented. Default is <code>PingManage.Fragment</code>.</li>
+	</ul>
 
-<p>Belirtilen IP adresine bir ping gönderir.</p>
+	<h4>Returns:</h4>
+	<p>A <code>PingSendStruct</code> object containing the results of the ping request.</p>
 
-<h4>Parametreler</h4>
+	<h4>Exceptions:</h4>
+	<p>If an error occurs, an <code>Exception</code> is thrown.</p>
 
-<ul>
-  <li><code>Address</code>: Ping gönderilecek IP adresi. Varsayılan değeri <code>MPM.Address</code>'dır.</li>
-  <li><code>Timeout</code>: Ping isteğinin zaman aşımı süresi (ms). Varsayılan değeri <code>MPM.Timeout</code>'dur.</li>
-  <li><code>Ttl</code>: Paketin TTL (Time to Live) değeri. Varsayılan değeri <code>MPM.Ttl</code>'dır.</li>
-  <li><code>Fragment</code>: Paketin bölünüp bölünmeyeceğini belirten bir değer. Varsayılan değeri <code>MPM.Fragment</code>'dır.</li>
-</ul>
+	<h4>Example:</h4>
+	<pre><code>using Skylark.Standard.Extension.Ping;
 
-<h4>Dönüş Değeri</h4>
+SPPSS result = PingExtension.Send("www.google.com");
+Console.WriteLine("Result: {0}", result.Result);</code></pre>
 
-<p>Ping sonucunu tutan <code>SPPSS</code> yapısal türü.</p>
+	<h3>SendAsync Method</h3>
+	<p>Sends a ping request to the specified address asynchronously and returns a <code>Task</code> object containing a <code>PingSendStruct</code> object with the results.</p>
 
-<h3><code>public static Task&lt;SPPSS&gt; SendAsync(string Address = MPM.Address, int Timeout = MPM.Timeout, int Ttl = MPM.Ttl, bool Fragment = MPM.Fragment)</code></h3>
+	<h4>Parameters:</h4>
+	<ul>
+		<li><code>Address</code>: Optional. The IP address or hostname of the destination. Default is <code>PingManage.Address</code>.</li>
+		<li><code>Timeout</code>: Optional. The maximum time, in milliseconds, to wait for a reply. Default is <code>PingManage.Timeout</code>.</li>
+		<li><code>Ttl</code>: Optional. The Time-to-Live value for the ping request. Default is <code>PingManage.Ttl</code>.</li>
+		<li><code>Fragment</code>: Optional. Specifies whether the ping packet should be fragmented. Default is <code>PingManage.Fragment</code>.</li>
+	</ul>
 
-<p><code>Send()</code> yöntemiyle aynı görevi yerine getirir, ancak görevi <code>Task</code> nesnesi olarak döndürür ve asenkron olarak çalışır.</p>
+	<h4>Returns:</h4>
+	<p>A <code>Task&lt;PingSendStruct&gt;</code> object containing the results of the ping request.</p>
 
-<h4>Parametreler</h4>
+	<h4>Exceptions:</h4>
+	<p>If an error occurs, an <code>Exception</code> is thrown.</p>
 
-<p>Yöntem parametreleri, <code>Send()</code> yöntemiyle aynıdır.</p>
+	<h4>Example:</h4>
+	<pre><code>using Skylark.Standard.Extension.Ping;
 
-<h4>Dönüş Değeri</h4>
-
-<p>Asenkron olarak çalışan <code>Task&lt;SPPSS&gt;</code> nesnesi.</p>
-
-<h2>Örnek Kullanım</h2>
-
-<p>Aşağıdaki örnekte, bir IP adresine ping gönderilir ve sonuçlar yazdırılır:</p>
-
-<pre><code>SPPSS result = PingExtension.Send("
+Task&lt;SPP
