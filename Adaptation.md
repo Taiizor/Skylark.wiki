@@ -1,4 +1,4 @@
-<h2>Adaptation Class</h2>
+<h1>Adaptation Class - Skylark.Helper Namespace</h1>
 <p>The <code>Adaptation</code> class provides static methods for adapting strings to desired formats.</p>
 <h3>Methods</h3>
 <p><code>Cut(string Value, int MaxLength):</code></p>
