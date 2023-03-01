@@ -63,4 +63,16 @@
 <h3>GetEncoding (private extension method)</h3>
 <pre><code class="lang-cs">private static Encoding GetEncoding(this SEET EncodeType, bool UseUtf8IfNotValid = false, string ErrorMessage = ErrorMessage)
 </code></pre>
-<p>Retrieves the <code>Encoding</
+<p>Retrieves the <code>Encoding</code> object for the specified encoding type.</p>
+<h4>Parameters</h4>
+<ul>
+<li><code>EncodeType</code>: The encoding type to retrieve the <code>Encoding</code> object for.</li>
+<li><code>UseUtf8IfNotValid</code>: A flag indicating whether to use UTF-8 encoding if the specified encoding type is not valid.</li>
+<li><code>ErrorMessage</code>: The error message to use if the specified encoding type is not valid.</li>
+</ul>
+<h4>Returns</h4>
+<p>The <code>Encoding</code> object for the specified encoding type.</p>
+<h4>Exceptions</h4>
+<ul>
+<li><code>SE</code>: If the encoding type is not a defined value in the <code>SEET</code> enum and <code>UseUtf8IfNotValid</code> is <code>false</code>.</li>
+</ul>
