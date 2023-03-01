@@ -45,6 +45,7 @@
     * [Paste](/Taiizor/Skylark/wiki/Board#Paste)
     * [PasteAsync](/Taiizor/Skylark/wiki/Board#PasteAsync)
 * [Length](/Taiizor/Skylark/wiki/Length)
+    * [Methods](/Taiizor/Skylark/wiki/Length#Methods)
     * [Text](/Taiizor/Skylark/wiki/Length#Text)
     * [Clamp](/Taiizor/Skylark/wiki/Length#Clamp)
     * [Parameter](/Taiizor/Skylark/wiki/Length#Parameter)
