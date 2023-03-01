@@ -130,3 +130,4 @@
 <li><a href="/Taiizor/Skylark/wiki/Higher-order_function" title="Higher-order function">Higher-order function</a></li>
 <li><a href="/Taiizor/Skylark/wiki/Lambda_calculus" title="Lambda calculus">Lambda calculus</a></li>
 </ul>
+<p>In the example code above, the <code>Skymath.Average</code> method is used to find the average of a sequence of numbers. The first argument to the method is an array of numbers, and the second argument is the initial value of the sum. The third argument is a lambda expression that takes two arguments, the sum so far and the next number in the sequence, and returns the new sum. The fourth argument is another lambda expression that takes the final sum and the count of numbers in the sequence, and returns the average. The method is generic, so it can be used with any numeric type, and any type for the sum and count. The example shows how it can be used with both <code>int</code> and <code>float</code> arrays.</p>
