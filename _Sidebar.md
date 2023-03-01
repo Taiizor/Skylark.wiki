@@ -38,8 +38,8 @@
 
 ### Helpers
 * [Board](/Taiizor/Skylark/wiki/Board)
-    * [Copy](/Taiizor/Skylark/wiki/Standard/Helper/Board/Copy)
-    * [Paste](/Taiizor/Skylark/wiki/Standard/Helper/Board/Paste)
+    * [Copy](/Taiizor/Skylark/wiki/Board#Copy)
+    * [Paste](/Taiizor/Skylark/wiki/Board#Paste)
 * [Length](/Taiizor/Skylark/wiki/Length)
 * [Format](/Taiizor/Skylark/wiki/Format)
 * [Culture](/Taiizor/Skylark/wiki/Culture)
