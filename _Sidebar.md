@@ -64,7 +64,7 @@
     * [ToDoubleAsync](/Taiizor/Skylark/wiki/Numeric#ToDoubleAsyncDecimal-Value)
     * [ToDecimal](/Taiizor/Skylark/wiki/Numeric#ToDecimalDouble-Value)
     * [ToDecimalAsync](/Taiizor/Skylark/wiki/Numeric#ToDecimalAsyncDouble-Value)
-    * [Numeral](/Taiizor/Skylark/wiki/Numeric#Numeral)
+    * [Numeral](/Taiizor/Skylark/wiki/Numeric#NumeralObject-Value-Bool-Decimal--True-Bool-Fraction--True-Int-Digit--2-Char-Number--0-String-Clear--DefaulTtype)
     * [NumeralAsync](/Taiizor/Skylark/wiki/Numeric#NumeralAsync)
 * [Currency](/Taiizor/Skylark/wiki/Currency)
     * [Properties](/Taiizor/Skylark/wiki/Currency#Properties)
