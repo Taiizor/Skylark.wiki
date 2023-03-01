@@ -72,6 +72,8 @@
     * [BlendToAvg](/Taiizor/Skylark/wiki/Colorise#BlendToAvg)
 * [Skymath](/Taiizor/Skylark/wiki/Skymath)
     * [Methods](/Taiizor/Skylark/wiki/Skymath#Methods)
+    * [Clamp Method](/Taiizor/Skylark/wiki/Skymath#Clamp-Method)
+    * [Average Method](/Taiizor/Skylark/wiki/Skymath#Average-Method)
 * [Numeric](/Taiizor/Skylark/wiki/Numeric)
     * [Methods](/Taiizor/Skylark/wiki/Numeric#Methods)
     * [ToDouble](/Taiizor/Skylark/wiki/Numeric#ToDoubleString-Value)
