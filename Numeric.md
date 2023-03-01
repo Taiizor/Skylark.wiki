@@ -1,10 +1,5 @@
-<h1>Numeric Helper Class</h1>
-<p>A helper class for numeric operations and conversions.</p>
-<h2>Namespace</h2>
-<p>Skylark.Helper</p>
-<h2>Classes</h2>
-<h3>Numeric</h3>
-<p>A static class for numeric operations and conversions.</p>
+<h1>Numeric</h1>
+<p>A static class containing methods for working with numeric values.</p>
 <h4>Constants</h4>
 <ul>
     <li>DefaultType = "Dot"</li>
