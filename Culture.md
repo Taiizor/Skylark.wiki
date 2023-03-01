@@ -127,6 +127,81 @@
         </tr>
 
 
+<table>
+  <thead>
+    <tr>
+      <th>Property</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>CurrentDisplayName</code></td>
+      <td>Gets the display name of the current culture.</td>
+    </tr>
+    <tr>
+      <td><code>CurrentUIDisplayName</code></td>
+      <td>Gets the display name of the current UI culture.</td>
+    </tr>
+    <tr>
+      <td><code>InvariantDisplayName</code></td>
+      <td>Gets the display name of the invariant culture.</td>
+    </tr>
+    <tr>
+      <td><code>InstalledUIDisplayName</code></td>
+      <td>Gets the display name of the installed UI culture.</td>
+    </tr>
+    <tr>
+      <td><code>ThreadCurrentDisplayName</code></td>
+      <td>Gets the display name of the default thread's current culture.</td>
+    </tr>
+    <tr>
+      <td><code>ThreadCurrentUIDisplayName</code></td>
+      <td>Gets the display name of the default thread's current UI culture.</td>
+    </tr>
+    <tr>
+      <td><code>CurrentEnglishName</code></td>
+      <td>Gets the English name of the current culture.</td>
+    </tr>
+    <tr>
+      <td><code>CurrentUIEnglishName</code></td>
+      <td>Gets the English name of the current UI culture.</td>
+    </tr>
+    <tr>
+      <td><code>InvariantEnglishName</code></td>
+      <td>Gets the English name of the invariant culture.</td>
+    </tr>
+    <tr>
+      <td><code>InstalledUIEnglishName</code></td>
+      <td>Gets the English name of the installed UI culture.</td>
+    </tr>
+    <tr>
+      <td><code>ThreadCurrentEnglishName</code></td>
+      <td>Gets the English name of the default thread's current culture.</td>
+    </tr>
+    <tr>
+      <td><code>ThreadCurrentUIEnglishName</code></td>
+      <td>Gets the English name of the default thread's current UI culture.</td>
+    </tr>
+    <tr>
+      <td><code>CurrentTwoLetterISOLanguageName</code></td>
+      <td>Gets the two-letter ISO language name of the current culture.</td>
+    </tr>
+    <tr>
+      <td><code>CurrentUITwoLetterISOLanguageName</code></td>
+      <td>Gets the two-letter ISO language name of the current UI culture.</td>
+    </tr>
+    <tr>
+      <td><code>InvariantTwoLetterISOLanguageName</code></td>
+      <td>Gets the two-letter ISO language name of the invariant culture.</td>
+    </tr>
+    <tr>
+      <td><code>InstalledUITwoLetterISOLanguageName</code></td>
+      <td>Gets the two-letter ISO language name of the installed UI culture.</td>
+    </tr>
+    <tr>
+      <td><code>ThreadCurrentTwoLetterISOLanguageName</code></td>
+      <td>Gets the two
 
 
 
