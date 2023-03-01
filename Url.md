@@ -129,8 +129,7 @@ Console.WriteLine(decodedUrl); // Çıktı: "https://www.example.com/search?q=sk
 <h4>Return Value</h4>
 <p>The encoded URL.</p>
 <h4>Code Example</h4>
-<pre><code>
-string url = "https://www.example.com/search?q=skylark";
+<pre><code>string url = "https://www.example.com/search?q=skylark";
 string encodedUrl = UrlExtension.Encode(url);
 Console.WriteLine(encodedUrl); // Output: "https%3A%2F%2Fwww.example.com%2Fsearch%3Fq%3Dskylark"
 </code></pre>
