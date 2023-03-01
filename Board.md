@@ -1,6 +1,6 @@
 <h1>Board Class - Skylark.Standard.Helper Namespace</h1>
 <p>The <code>Board</code> class provides functions to manage a clipboard object.</p>
-<h2>Functions</h2>
+<h2>Methods</h2>
 <h3>Copy</h3>
 <p>Copies the given object to the clipboard.</p>
 <pre><code>public static void Copy(object Value)
