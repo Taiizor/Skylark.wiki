@@ -68,11 +68,11 @@ using Skylark.Enum;
 
 class Program
 {
-	static void Main()
-	{
-		// Detect the decimal separator character
-		char decimalSeparator = Detect.Char;
-		Console.WriteLine($"Decimal separator: {decimalSeparator}");
+    static void Main()
+    {
+        // Detect the decimal separator character
+        char decimalSeparator = Detect.Char;
+        Console.WriteLine($"Decimal separator: {decimalSeparator}");
 
 		// Detect the opposite decimal separator character
 		char oppositeDecimalSeparator = Detect.CharCross;
