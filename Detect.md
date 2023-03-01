@@ -1,46 +1,57 @@
-<h1>Board Class - Skylark.Standard.Helper Namespace</h1>
-<p>The <code>Board</code> class provides functions to manage a clipboard object.</p>
+<h1>Detect Class</h1>
+<p>The <code>Detect</code> class provides static methods and properties for detecting the decimal separator character in the current culture.</p>
+<h2>Namespace</h2>
+<p>The <code>Detect</code> class is defined within the <code>Skylark.Helper</code> namespace.</p>
+<h2>Fields</h2>
+<ul>
+<li><code>Char</code>: Gets the decimal separator character in the current culture.</li>
+<li><code>CharCross</code>: Gets the opposite decimal separator character in the current culture.</li>
+<li><code>Enum</code>: Gets the <code>SEDT</code> enumeration value that corresponds to the <code>Char</code> field.</li>
+<li><code>EnumCross</code>: Gets the <code>SEDT</code> enumeration value that corresponds to the <code>CharCross</code> field.</li>
+<li><code>String</code>: Gets the string representation of the <code>Char</code> field.</li>
+<li><code>StringCross</code>: Gets the string representation of the <code>CharCross</code> field.</li>
+</ul>
+<h3>SEDT Enumeration</h3>
+<p>The <code>SEDT</code> enumeration specifies the type of decimal separator character detected.</p>
+<pre><code>public enum SEDT
+{
+    None,
+    Dot,
+    Comma
+}
+</code></pre>
 <h2>Methods</h2>
-<h3>Copy</h3>
-<p>Copies the given object to the clipboard.</p>
-<pre><code>public static void Copy(object Value)
-</code></pre>
-<p><b>Parameters:</b></p>
-<ul>
-    <li><code>Value</code>: The object to copy to the clipboard.</li>
-</ul>
-<h3>CopyAsync</h3>
-<p>Copies the given object to the clipboard asynchronously.</p>
-<pre><code>public static Task CopyAsync(object Value)
-</code></pre>
-<p><b>Parameters:</b></p>
-<ul>
-    <li><code>Value</code>: The object to copy to the clipboard.</li>
-</ul>
-<h3>Paste</h3>
-<p>Retrieves the object from the clipboard.</p>
-<pre><code>public static object Paste(bool Clear = false, object Back = null)
-</code></pre>
-<p><b>Parameters:</b></p>
-<ul>
-    <li><code>Clear</code> (optional): If <code>true</code>, clears the clipboard after retrieving the object. Default is <code>false</code>.</li>
-    <li><code>Back</code> (optional): The object to return if the clipboard is empty. Default is <code>null</code>.</li>
-</ul>
-<h3>PasteAsync</h3>
-<p>Retrieves the object from the clipboard asynchronously.</p>
-<pre><code>public static Task&lt;object&gt; PasteAsync(bool Clear = false, object Back = null)
-</code></pre>
-<p><b>Parameters:</b></p>
-<ul>
-    <li><code>Clear</code> (optional): If <code>true</code>, clears the clipboard after retrieving the object. Default is <code>false</code>.</li>
-    <li><code>Back</code> (optional): The object to return if the clipboard is empty. Default is <code>null</code>.</li>
-</ul>
-<p><b>Example Usage:</b></p>
-<pre><code>// Copy a string to the clipboard
-string myString = "Hello, world!";
-Board.Copy(myString);
-// Retrieve the string from the clipboard
-string retrievedString = (string)Board.Paste();
-Console.WriteLine(retrievedString);
-</code></pre>
-<p><b>Note:</b> These functions use an <code>object</code> to store the clipboard content, which can hold any type of object. If you store a value type (such as an <code>int</code> or <code>bool</code>) in the clipboard, be sure to cast it back to the correct type when you retrieve it.</p>
+<p>The <code>Detect</code> class does not have any methods.</p>
+<h2>Example Usage</h2>
+<p>The following example demonstrates how to use the <code>Detect</code> class to determine the decimal separator character and corresponding enumeration value in the current culture:</p>
+<pre><code>using SEDT = Skylark.Enum.DetectType;
+
+namespace Skylark.Helper
+{
+    public static class Detect
+    {
+        public static char Char => Formula.Contains('.') ? '.' : ',';
+
+        public static char CharCross => Char == '.' ? ',' : '.';
+
+        public static SEDT Enum => Char switch
+        {
+            '.' =&gt; SEDT.Dot,
+            ',' =&gt; SEDT.Comma,
+            _ =&gt; SEDT.None,
+        };
+
+        public static SEDT EnumCross => CharCross switch
+        {
+            '.' =&gt; SEDT.Dot,
+            ',' =&gt; SEDT.Comma,
+            _ =&gt; SEDT.None,
+        };
+
+        public static string String => $"{Char}";
+
+        public static string StringCross => $"{CharCross}";
+
+        private static string Formula => $"{10 / 3f}";
+    }
+}</code></pre>
