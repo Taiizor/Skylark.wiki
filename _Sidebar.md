@@ -48,6 +48,7 @@
     * [Methods](/Taiizor/Skylark/wiki/Detect#Methods)
     * [Fields](/Taiizor/Skylark/wiki/Detect#Fields)
     * [DetectType Enumeration](/Taiizor/Skylark/wiki/Detect#DetectType-Enumeration)
+    * [Properties](/Taiizor/Skylark/wiki/Detect#Properties)
 * [Length](/Taiizor/Skylark/wiki/Length)
     * [Methods](/Taiizor/Skylark/wiki/Length#Methods)
     * [Text](/Taiizor/Skylark/wiki/Length#Text)
