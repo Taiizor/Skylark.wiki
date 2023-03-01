@@ -66,9 +66,6 @@
 </code></pre>
 
 
-
-<h2>Methods</h2>
-<p>The <code>Detect</code> class does not have any methods.</p>
 <h2>Example Usage</h2>
 <p>The following example demonstrates how to use the <code>Detect</code> class to determine the decimal separator character and corresponding enumeration value in the current culture:</p>
 <pre><code>using SEDT = Skylark.Enum.DetectType;
