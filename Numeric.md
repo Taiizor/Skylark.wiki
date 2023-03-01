@@ -1,11 +1,11 @@
 <h1>Numeric Class - Skylark.Helper Namespace</h1>
 <p>The <code>Numeric</code> class provides methods for converting numeric values and formatting numbers.</p>
-<h2>Namespace</h2>
+<!--<h2>Namespace</h2>
 <p><code>Skylark.Helper</code></p>
 <h2>Classes</h2>
 <ul>
     <li>Numeric</li>
-</ul>
+</ul>-->
 <h2>Methods</h2>
 <h3>ToDouble(string Value)</h3>
 <p>Returns the <code>double</code> representation of the specified string.</p>
