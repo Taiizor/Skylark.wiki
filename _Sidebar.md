@@ -65,6 +65,8 @@
     * [Methods](/Taiizor/Skylark/wiki/Format#Methods)
 * [Culture](/Taiizor/Skylark/wiki/Culture)
     * [Methods](/Taiizor/Skylark/wiki/Culture#Methods)
+* [Skymath](/Taiizor/Skylark/wiki/Skymath)
+    * [Methods](/Taiizor/Skylark/wiki/Skymath#Methods)
 * [Colorise](/Taiizor/Skylark/wiki/Colorise)
     * [Methods](/Taiizor/Skylark/wiki/Colorise#Methods)
     * [ToBlend](/Taiizor/Skylark/wiki/Colorise#ToBlend)
