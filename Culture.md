@@ -149,4 +149,56 @@
         <td>ThreadCurrentTwoLetterISOLanguageName</td>
         <td>Gets the two-letter ISO language name of the default culture of the current thread.</td>
     </tr>
+    <tr>
+        <td>ThreadCurrentUITwoLetterISOLanguageName</td>
+        <td>Gets the two-letter ISO language name of the current thread's UI culture.</td>
+    </tr>
+    <tr>
+        <td>CurrentThreeLetterISOLanguageName</td>
+        <td>Gets the three-letter ISO language name of the current culture.</td>
+    </tr>
+    <tr>
+        <td>CurrentUIThreeLetterISOLanguageName</td>
+        <td>Gets the three-letter ISO language name of the current thread's UI culture.</td>
+    </tr>
+    <tr>
+        <td>InvariantThreeLetterISOLanguageName</td>
+        <td>Gets the three-letter ISO language name of the invariant culture.</td>
+    </tr>
+    <tr>
+        <td>InstalledUIThreeLetterISOLanguageName</td>
+        <td>Gets the three-letter ISO language name of the culture that is currently installed as the default UI culture on the system.</td>
+    </tr>
+    <tr>
+        <td>ThreadCurrentThreeLetterISOLanguageName</td>
+        <td>Gets the three-letter ISO language name of the current thread's culture.</td>
+    </tr>
+    <tr>
+        <td>ThreadCurrentUIThreeLetterISOLanguageName</td>
+        <td>Gets the three-letter ISO language name of the current thread's UI culture.</td>
+    </tr>
+    <tr>
+        <td>CurrentThreeLetterWindowsLanguageName</td>
+        <td>Gets the three-letter Windows language name of the current culture.</td>
+    </tr>
+    <tr>
+        <td>CurrentUIThreeLetterWindowsLanguageName</td>
+        <td>Gets the three-letter Windows language name of the current thread's UI culture.</td>
+    </tr>
+    <tr>
+        <td>InvariantThreeLetterWindowsLanguageName</td>
+        <td>Gets the three-letter Windows language name of the invariant culture.</td>
+    </tr>
+    <tr>
+        <td>InstalledUIThreeLetterWindowsLanguageName</td>
+        <td>Gets the three-letter Windows language name of the culture that is currently installed as the default UI culture on the system.</td>
+    </tr>
+    <tr>
+        <td>ThreadCurrentThreeLetterWindowsLanguageName</td>
+        <td>Gets the three-letter Windows language name of the current thread's culture.</td>
+    </tr>
+    <tr>
+        <td>ThreadCurrentUIThreeLetterWindowsLanguageName</td>
+        <td>Gets the three-letter Windows language name of the current thread's UI culture.</td>
+    </tr>
 </table>
