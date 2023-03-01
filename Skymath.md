@@ -1,5 +1,5 @@
-<h1>Skylark.Helper.Skymath Class</h1>
-<p>The <code>Skylark.Helper.Skymath</code> class provides useful math functions.</p>
+<h1>Skymath Class - Skylark.Helper Namespace</h1>
+<p>The <code>Skymath</code> class provides useful math functions.</p>
 <h2>Methods</h2>
 <h3>Clamp Method</h3>
 <p>The <code>Clamp</code> method clamps a value between a minimum and a maximum value.</p>
