@@ -47,4 +47,5 @@ Console.WriteLine("Result: {0}", result.Result);</code></pre>
         <h4>Example:</h4>
         <pre>
         <code>using Skylark.Standard.Extension.Ping;
-        Task&lt;SPP
+Task&lt;SPP&gt; result await PingExtension.SendAsync("www.google.com");
+Console.WriteLine("Result: {0}", result.Result);</code></pre>
