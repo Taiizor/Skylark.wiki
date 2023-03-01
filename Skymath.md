@@ -86,3 +86,34 @@
         </tr>
     </tbody>
 </table>
+
+
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Skymath Class</title>
+</head>
+<body>
+	<h1>Skymath Class</h1>
+	<p>The <code>Skymath</code> class contains static methods for mathematical operations.</p>
+	<h2>Methods</h2>
+	<h3><code>Clamp</code></h3>
+	<p>Determines if a number is at least <code>Min</code> and at most <code>Max</code>. If <code>Value</code> is above <code>Max</code>, returns <code>Max</code>. If <code>Value</code> is below <code>Min</code>, returns <code>Min</code>.</p>
+	<h4>Parameters</h4>
+	<dl>
+		<dt><code>Value</code></dt>
+		<dd>The value to clamp</dd>
+		<dt><code>Min</code></dt>
+		<dd>Minimum value to compare</dd>
+		<dt><code>Max</code></dt>
+		<dd>Maximum value to compare</dd>
+	</dl>
+	<h4>Type Parameters</h4>
+	<dl>
+		<dt><code>T</code></dt>
+		<dd>The comparable type to clamp</dd>
+	</dl>
+	<h4>Returns</h4>
+	<p>The clamped value</p>
+	<h4>C# Signature</h4>
+	<pre><code class="language-csharp">public static T Clamp&lt
