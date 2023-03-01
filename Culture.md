@@ -83,82 +83,78 @@
     <td>Gets the native name of the default culture for new threads created within the current process.</td>
   </tr>
 
-  <tr>
-    <td>ThreadCurrentUINativeName</td>
-    <td>Returns the native name of the default UI culture for the current thread.</td>
-  </tr>
-  <tr>
-    <td>CurrentDisplayName</td>
-    <td>Returns the display name of the current culture.</td>
-  </tr>
-  <tr>
-    <td>CurrentUIDisplayName</td>
-    <td>Returns the display name of the current UI culture.</td>
-  </tr>
-  <tr>
-    <td>InvariantDisplayName</td>
-    <td>Returns the display name of the invariant culture.</td>
-  </tr>
-  <tr>
-    <td>InstalledUIDisplayName</td>
-    <td>Returns the display name of the installed UI culture.</td>
-  </tr>
-  <tr>
-    <td>ThreadCurrentDisplayName</td>
-    <td>Returns the display name of the default culture for the current thread.</td>
-  </tr>
-  <tr>
-    <td>ThreadCurrentUIDisplayName</td>
-    <td>Returns the display name of the default UI culture for the current thread.</td>
-  </tr>
-  <tr>
-    <td>CurrentEnglishName</td>
-    <td>Returns the English name of the current culture.</td>
-  </tr>
-  <tr>
-    <td>CurrentUIEnglishName</td>
-    <td>Returns the English name of the current UI culture.</td>
-  </tr>
-  <tr>
-    <td>InvariantEnglishName</td>
-    <td>Returns the English name of the invariant culture.</td>
-  </tr>
-  <tr>
-    <td>InstalledUIEnglishName</td>
-    <td>Returns the English name of the installed UI culture.</td>
-  </tr>
-  <tr>
-    <td>ThreadCurrentEnglishName</td>
-    <td>Returns the English name of the default culture for the current thread.</td>
-  </tr>
-  <tr>
-    <td>ThreadCurrentUIEnglishName</td>
-    <td>Returns the English name of the default UI culture for the current thread.</td>
-  </tr>
-  <tr>
-    <td>CurrentTwoLetterISOLanguageName</td>
-    <td>Returns the two-letter ISO language name of the current culture.</td>
-  </tr>
-  <tr>
-    <td>CurrentUITwoLetterISOLanguageName</td>
-    <td>Returns the two-letter ISO language name of the current UI culture.</td>
-  </tr>
-  <tr>
-    <td>InvariantTwoLetterISOLanguageName</td>
-    <td>Returns the two-letter ISO language name of the invariant culture.</td>
-  </tr>
-  <tr>
-    <td>InstalledUITwoLetterISOLanguageName</td>
-    <td>Returns the two-letter ISO language name of the installed UI culture.</td>
-  </tr>
-  <tr>
-    <td>ThreadCurrentTwoLetterISOLanguageName</td>
-    <td>Returns the two-letter ISO language name of the default culture for the current thread.</td>
-  </tr>
-  <tr>
-    <td>ThreadCurrentUITwoLetterISOLanguageName</td>
-    <td>Returns the two-letter ISO language name of the default UI culture for the current thread.</td>
-  </tr>
+    <tr>
+      <td>ThreadCurrentUINativeName</td>
+      <td>Gets the native name of the default user interface culture of the current thread.</td>
+    </tr>
+    <tr>
+      <td>CurrentDisplayName</td>
+      <td>Gets the display name of the current culture.</td>
+    </tr>
+    <tr>
+      <td>CurrentUIDisplayName</td>
+      <td>Gets the display name of the current user interface culture.</td>
+    </tr>
+    <tr>
+      <td>InvariantDisplayName</td>
+      <td>Gets the display name of the invariant culture.</td>
+    </tr>
+    <tr>
+      <td>InstalledUIDisplayName</td>
+      <td>Gets the display name of the culture that is associated with the current thread's input language.</td>
+    </tr>
+    <tr>
+      <td>ThreadCurrentDisplayName</td>
+      <td>Gets the display name of the default culture of the current thread.</td>
+    </tr>
+    <tr>
+      <td>ThreadCurrentUIDisplayName</td>
+      <td>Gets the display name of the default user interface culture of the current thread.</td>
+    </tr>
+    <tr>
+      <td>CurrentEnglishName</td>
+      <td>Gets the English name of the current culture.</td>
+    </tr>
+    <tr>
+      <td>CurrentUIEnglishName</td>
+      <td>Gets the English name of the current user interface culture.</td>
+    </tr>
+    <tr>
+      <td>InvariantEnglishName</td>
+      <td>Gets the English name of the invariant culture.</td>
+    </tr>
+    <tr>
+      <td>InstalledUIEnglishName</td>
+      <td>Gets the English name of the culture that is associated with the current thread's input language.</td>
+    </tr>
+    <tr>
+      <td>ThreadCurrentEnglishName</td>
+      <td>Gets the English name of the default culture of the current thread.</td>
+    </tr>
+    <tr>
+      <td>ThreadCurrentUIEnglishName</td>
+      <td>Gets the English name of the default user interface culture of the current thread.</td>
+    </tr>
+    <tr>
+      <td>CurrentTwoLetterISOLanguageName</td>
+      <td>Gets the two-letter ISO language name of the current culture.</td>
+    </tr>
+    <tr>
+      <td>CurrentUITwoLetterISOLanguageName</td>
+      <td>Gets the two-letter ISO language name of the current user interface culture.</td>
+    </tr>
+    <tr>
+      <td>InvariantTwoLetterISOLanguageName</td>
+      <td>Gets the two-letter ISO language name of the invariant culture.</td>
+    </tr>
+    <tr>
+      <td>InstalledUITwoLetterISOLanguageName</td>
+      <td>Gets the two-letter ISO language name of the culture that is associated with the current thread's input language.</td>
+    </tr>
+    <tr>
+      <td>ThreadCurrentTwoLetterISOLanguageName</td>
+      <td>Gets the two-letter ISO language name of the default culture of the current thread.</td>
+    </tr>
 
 
 </table>
