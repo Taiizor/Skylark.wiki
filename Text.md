@@ -78,4 +78,42 @@
     <tr>
       <td>Text</td>
       <td>Generates a random string of a specified length.</td>
-      <
+      <td>
+<ul>
+<li>Length (optional): The length of the string to generate. Default value is the Length property.</li>
+</ul>
+</td>
+<td>string</td>
+</tr>
+<tr>
+<td>TextAsync</td>
+<td>Generates a random string of a specified length. This method runs asynchronously.</td>
+<td>
+<ul>
+<li>Length (optional): The length of the string to generate. Default value is the Length property.</li>
+</ul>
+</td>
+<td>Task<string></td>
+</tr>
+<tr>
+<td>List</td>
+<td>Generates a list of random strings.</td>
+<td>
+<ul>
+<li>Length (optional): The length of each string in the list. Default value is the Length property.</li>
+<li>Count (optional): The number of strings to generate. Default value is the List property.</li>
+<li>Symbol (optional): The symbol to use when separating the strings in the list. Default value is the ListSymbol property.</li>
+</ul>
+</td>
+<td>List<string></td>
+</tr>
+<tr>
+<td>ListAsync</td>
+<td>Generates a list of random strings. This method runs asynchronously.</td>
+<td>
+<ul>
+<li>Length (optional): The length of each string in the list. Default value is the Length property.</li>
+<li>Count (optional): The number of strings to generate. Default value is the List property.</li>
+<li>Symbol (optional): The symbol to use when separating the strings in the list. Default value is the ListSymbol property.</li>
+</ul>
+</td>
