@@ -1,4 +1,4 @@
-<h2>Length</h2>
+<h1>Length Class - Skylark.Helper Namespace</h1>
 <p>
     The <code>Length</code> class provides helper functions for working with string lengths and clamping integers.
 </p>
