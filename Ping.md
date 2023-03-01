@@ -39,5 +39,5 @@ Console.WriteLine("Result: {0}", result.Result);</code></pre>
 <p>If an error occurs, an <code>Exception</code> is thrown.</p>
 <h4>Example:</h4>
 <pre><code>using Skylark.Standard.Extension.Ping;
-Task&lt;SPP&gt; result await PingExtension.SendAsync("www.google.com");
+Task&lt;SPP&gt; result = await PingExtension.SendAsync("www.google.com");
 Console.WriteLine("Result: {0}", result.Result.Result);</code></pre>
