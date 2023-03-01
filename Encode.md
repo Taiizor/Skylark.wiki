@@ -41,6 +41,7 @@
     UTF32,
     ASCII,
     Unicode,
+    Default,
     BigEndianUnicode
 }
 </code></pre>
