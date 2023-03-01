@@ -123,3 +123,10 @@
 <span class="kt">float</span> <span class="n">averageFloat</span> <span class="o">=</span> <span class="nc">Skymath</span><span class="o">.</span><span class="na">Average</span><span class="o"><</span><span class="kt">float</span><span class="o">,</span> <span class="kt">float</span><span class="o">,</span> <span class="kt">int</span><span class="o">>(</span><span class="n">floatNumbers</span><span class="p">,</span> <span class="mf">0.0f</span><span class="p">,</span> <span class="o">(</span><span class="n">sum</span><span class="p">,</span> <span class="n">next</span><span class="p">)</span> <span class="o">=></span> <span class="n">sum</span> <span class="o">+</span> <span class="n">next</span><span class="p">,</span> <span class="o">(</span><span class="n">sum</span><span class="p">,</span> <span class="n">count</span><span class="p">)</span> <span class="o">=></span> <span class="n">sum</span> <span class="o">/</span> <span class="n">count</span><span class="p">);</span> <span class="c1">// Output: 2.75</span>
 </pre>
 </div>
+<p><strong>See also</strong></p>
+<ul>
+<li><a href="/wiki/LINQ" title="LINQ">LINQ</a></li>
+<li><a href="/wiki/Functional_programming" title="Functional programming">Functional programming</a></li>
+<li><a href="/wiki/Higher-order_function" title="Higher-order function">Higher-order function</a></li>
+<li><a href="/wiki/Lambda_calculus" title="Lambda calculus">Lambda calculus</a></li>
+</ul>
