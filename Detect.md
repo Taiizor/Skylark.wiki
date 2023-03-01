@@ -99,5 +99,4 @@ Console.WriteLine($"Decimal separator string: {decimalSeparatorString}");
 
 // Get the opposite decimal separator as a string
 string oppositeDecimalSeparatorString = Detect.StringCross;
-Console.WriteLine($"Opposite decimal separator string: {oppositeDecimalSeparatorString}");
-</code></pre>
+Console.WriteLine($"Opposite decimal separator string: {oppositeDecimalSeparatorString}");</code></pre>
