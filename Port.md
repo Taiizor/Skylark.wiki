@@ -83,3 +83,97 @@ foreach (var item in services)
 // Output:
 // 80: HTTP
 // 443: HTTPS</code></pre>
+
+
+
+
+
+<!-- Wiki Page for PortExtension Class -->
+
+<h1>PortExtension Class</h1>
+
+<p><strong>Namespace:</strong> Skylark.Standard.Extension.Port</p>
+<p><strong>Assembly:</strong> Skylark.Standard.dll</p>
+<p><strong>Package:</strong> Skylark.Standard</p>
+
+This class provides extension methods for port-related operations.
+
+<h2>Inheritance</h2>
+<ul>
+<li>System.Object</li>
+</ul>
+
+<h2>Methods</h2>
+
+<h3>Info</h3>
+<p>Gets information about a specified port.</p>
+
+<blockquote>
+  <p><strong>Syntax</strong></p>
+  <pre><code>public static string Info(int Port = MPPM.Port);</code></pre>
+</blockquote>
+
+<blockquote>
+  <p><strong>Parameters</strong></p>
+  <ul>
+    <li><code>Port</code> (optional)<br>The port number to get information about. Defaults to <code>MPPM.Port</code>.</li>
+  </ul>
+</blockquote>
+
+<blockquote>
+  <p><strong>Returns</strong></p>
+  <ul>
+    <li>A <see cref="System.String"/> object that contains information about the specified port.</li>
+  </ul>
+</blockquote>
+
+<h4>Examples</h4>
+<p>The following example demonstrates how to use the <code>Info</code> method to get information about a port.</p>
+<pre><code>string result = PortExtension.Info(80);</code></pre>
+
+<h3>InfoAsync</h3>
+<p>Asynchronously gets information about a specified port.</p>
+
+<blockquote>
+  <p><strong>Syntax</strong></p>
+  <pre><code>public static Task&lt;string&gt; InfoAsync(int Port = MPPM.Port);</code></pre>
+</blockquote>
+
+<blockquote>
+  <p><strong>Parameters</strong></p>
+  <ul>
+    <li><code>Port</code> (optional)<br>The port number to get information about. Defaults to <code>MPPM.Port</code>.</li>
+  </ul>
+</blockquote>
+
+<blockquote>
+  <p><strong>Returns</strong></p>
+  <ul>
+    <li>A <see cref="System.Threading.Tasks.Task{TResult}"/> object representing the asynchronous operation that returns a <see cref="System.String"/> object that contains information about the specified port.</li>
+  </ul>
+</blockquote>
+
+<h4>Examples</h4>
+<p>The following example demonstrates how to use the <code>InfoAsync</code> method to get information about a port asynchronously.</p>
+<pre><code>Task&lt;string&gt; task = PortExtension.InfoAsync(80);
+string result = await task;</code></pre>
+
+<h3>Info</h3>
+<p>Gets information about an array of ports.</p>
+
+<blockquote>
+  <p><strong>Syntax</strong></p>
+  <pre><code>public static Dictionary&lt;int, string&gt; Info(int[] Ports = null);</code></pre>
+</blockquote>
+
+<blockquote>
+  <p><strong>Parameters</strong></p>
+  <ul>
+    <li><code>Ports</code> (optional)<br>An array of port numbers to get information about. Defaults to <code>MPPM.Ports</code>.</li>
+  </ul>
+</blockquote>
+
+<blockquote>
+  <p><strong>Returns</strong></p>
+  <ul>
+    <li>A <see cref="System.Collections.Generic.Dictionary{TKey, TValue}"/> object that
