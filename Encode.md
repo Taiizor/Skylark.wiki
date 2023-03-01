@@ -1,5 +1,5 @@
-<h1 class="title">Encode Class</h1>
-<p class="description">This static class provides methods to convert text to bytes and bytes to text using various encoding types.</p>
+<h1 class="title">Encode Class - Skylark.Helper Namespace</h1>
+<p class="description">The <code>Encode</code> class provides methods to convert text to bytes and bytes to text using various encoding types.</p>
 
 <h2 id="methods">Methods</h2>
 
