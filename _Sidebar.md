@@ -39,8 +39,8 @@
 ### Helpers
 * [Board](/Taiizor/Skylark/wiki/Board)
     * [Copy](/Taiizor/Skylark/wiki/Board#Copy)
-    * [Paste](/Taiizor/Skylark/wiki/Board#Paste)
     * [CopyAsync](/Taiizor/Skylark/wiki/Board#CopyAsync)
+    * [Paste](/Taiizor/Skylark/wiki/Board#Paste)
     * [PasteAsync](/Taiizor/Skylark/wiki/Board#PasteAsync)
 * [Length](/Taiizor/Skylark/wiki/Length)
     * [Text](/Taiizor/Skylark/wiki/Length#Text)
