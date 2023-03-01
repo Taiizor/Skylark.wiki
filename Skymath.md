@@ -113,7 +113,7 @@
 <p>The average of all elements as type <code>TOut</code>.</p>
 <p><strong>Examples</strong></p>
 <div class="highlight highlight-source-cs">
-<pre>
+    <pre>
 <span class="kd">using</span> <span class="nx">Skylark</span><span class="p">;</span>
 <span class="c1">// Find the average of integers.</span>
 <span class="kt">int</span><span class="p">[]</span> <span class="n">numbers</span> <span class="o">=</span> <span class="p">{</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">};</span>
@@ -125,9 +125,9 @@
 </div>
 <p><strong>See also</strong></p>
 <ul>
-<li><a href="/Taiizor/Skylark/wiki/LINQ" title="LINQ">LINQ</a></li>
-<li><a href="/Taiizor/Skylark/wiki/Functional_programming" title="Functional programming">Functional programming</a></li>
-<li><a href="/Taiizor/Skylark/wiki/Higher-order_function" title="Higher-order function">Higher-order function</a></li>
-<li><a href="/Taiizor/Skylark/wiki/Lambda_calculus" title="Lambda calculus">Lambda calculus</a></li>
+    <li><a href="/Taiizor/Skylark/wiki/LINQ" title="LINQ">LINQ</a></li>
+    <li><a href="/Taiizor/Skylark/wiki/Functional_programming" title="Functional programming">Functional programming</a></li>
+    <li><a href="/Taiizor/Skylark/wiki/Higher-order_function" title="Higher-order function">Higher-order function</a></li>
+    <li><a href="/Taiizor/Skylark/wiki/Lambda_calculus" title="Lambda calculus">Lambda calculus</a></li>
 </ul>
 <p>In the example code above, the <code>Skymath.Average</code> method is used to find the average of a sequence of numbers. The first argument to the method is an array of numbers, and the second argument is the initial value of the sum. The third argument is a lambda expression that takes two arguments, the sum so far and the next number in the sequence, and returns the new sum. The fourth argument is another lambda expression that takes the final sum and the count of numbers in the sequence, and returns the average. The method is generic, so it can be used with any numeric type, and any type for the sum and count. The example shows how it can be used with both <code>int</code> and <code>float</code> arrays.</p>
