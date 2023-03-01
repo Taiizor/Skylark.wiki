@@ -1,58 +1,78 @@
 <h1>UrlExtension Class - Skylark.Standard.Helper Namespace</h1>
 
-<p>The <code>UrlExtension</code> class provides extension methods for encoding and decoding URLs.</p>
+<p><code>Skylark.Standard.Extension.Url</code> isim alanı altında bulunan <code>UrlExtension</code> sınıfı, URL kodlama ve çözme işlemleri için genişletme yöntemleri sağlar.</p>
 
-<h2>Namespace</h2>
+<h2>Kod Örnekleri</h2>
 
-<pre><code>Skylark.Standard.Extension.Url</code></pre>
+<p>Aşağıda, <code>UrlExtension</code> sınıfındaki tüm yöntemlerin örnek kullanımları verilmiştir:</p>
 
-<h2>Assembly</h2>
+<h3><code>Encode(string Url = MUUM.Url)</code></h3>
 
-<pre><code>Skylark.Standard.dll</code></pre>
+<p>Belirtilen URL'yi kodlar.</p>
 
-<h2>Inheritance</h2>
+<h4>Parametreler</h4>
+<table>
+    <thead>
+        <tr>
+            <th>İsim</th>
+            <th>Açıklama</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><code>Url</code></td>
+            <td>URL'nin kodlanması gereken sürümü. Varsayılan değer, <code>Skylark.Standard.Manage.Url.UrlManage.Url</code> sabitidir.</td>
+        </tr>
+    </tbody>
+</table>
 
-<pre><code>System.Object &gt; UrlExtension</code></pre>
+<h4>Dönen Değerler</h4>
+<p>Kodlanmış URL.</p>
 
-<h2>Syntax</h2>
-
-<pre><code>public static class UrlExtension</code></pre>
-
-<h2>Methods</h2>
-
-<dl>
-  <dt><code>public static string Encode(string Url = MUUM.Url)</code></dt>
-  <dd>Encodes the specified URL.</dd>
-  
-  <dt><code>public static Task&lt;string&gt; EncodeAsync(string Url = MUUM.Url)</code></dt>
-  <dd>Encodes the specified URL asynchronously.</dd>
-  
-  <dt><code>public static string Decode(string Url = MUUM.Url)</code></dt>
-  <dd>Decodes the specified URL.</dd>
-  
-  <dt><code>public static Task&lt;string&gt; DecodeAsync(string Url = MUUM.Url)</code></dt>
-  <dd>Decodes the specified URL asynchronously.</dd>
-</dl>
-
-<h2>Remarks</h2>
-
-<p>The <code>UrlExtension</code> class provides a convenient way to encode and decode URLs. The <code>Encode</code> method takes a URL as input and returns the encoded version of the URL. The <code>Decode</code> method takes an encoded URL as input and returns the original URL.</p>
-
-<h2>Examples</h2>
-
-<p>The following example demonstrates how to use the <code>Encode</code> and <code>Decode</code> methods:</p>
-
-<pre><code>// Encode a URL
-string encodedUrl = UrlExtension.Encode("https://www.example.com?param1=value1&amp;param2=value2");
-Console.WriteLine("Encoded URL: " + encodedUrl);
-
-// Decode the URL
-string decodedUrl = UrlExtension.Decode(encodedUrl);
-Console.WriteLine("Decoded URL: " + decodedUrl);
+<h4>Kod Örneği</h4>
+<pre><code>
+string url = "https://www.example.com/search?q=skylark";
+string encodedUrl = UrlExtension.Encode(url);
+Console.WriteLine(encodedUrl); // Çıktı: "https%3A%2F%2Fwww.example.com%2Fsearch%3Fq%3Dskylark"
 </code></pre>
 
-<p>Output:</p>
+<h3><code>EncodeAsync(string Url = MUUM.Url)</code></h3>
 
-<pre><code>Encoded URL: https%3A%2F%2Fwww.example.com%3Fparam1%3Dvalue1%26param2%3Dvalue2
-Decoded URL: https://www.example.com?param1=value1&amp;param2=value2
+<p>Belirtilen URL'yi asenkron olarak kodlar.</p>
+
+<h4>Parametreler</h4>
+<table>
+    <thead>
+        <tr>
+            <th>İsim</th>
+            <th>Açıklama</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><code>Url</code></td>
+            <td>URL'nin kodlanması gereken sürümü. Varsayılan değer, <code>Skylark.Standard.Manage.Url.UrlManage.Url</code> sabitidir.</td>
+        </tr>
+    </tbody>
+</table>
+
+<h4>Dönen Değerler</h4>
+<p>Kodlanmış URL.</p>
+
+<h4>Kod Örneği</h4>
+<pre><code>
+string url = "https://www.example.com/search?q=skylark";
+string encodedUrl = await UrlExtension.EncodeAsync(url);
+Console.WriteLine(encodedUrl); // Çıktı: "https%3A%2F%2Fwww.example.com%2Fsearch%3Fq%3Dskylark"
 </code></pre>
+
+<h3><code>Decode(string Url = MUUM.Url)</code></h3>
+
+<p>Belirtilen URL'yi çözer.</p>
+
+<h4>Parametreler</h4>
+<table>
+    <thead>
+        <tr>
+            <th>İsim</th>
+            <th>A
