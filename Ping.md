@@ -1,11 +1,11 @@
-<h1>PingExtension Class</h1>
-<p>The PingExtension class provides extension methods for sending ping requests and receiving ping replies.</p>
-<h2>Namespace:</h2>
+<h1>PingExtension Class - Skylark.Standard.Helper Namespace</h1>
+<p>The <code>PingExtension</code> class provides extension methods for sending ping requests and receiving ping replies.</p>
+<!--<h2>Namespace:</h2>
 <p><code>Skylark.Standard.Extension.Ping</code></p>
 <h2>Assembly:</h2>
 <p><code>Skylark.Standard.dll</code></p>
 <h2>Syntax:</h2>
-<pre><code>public static class PingExtension</code></pre>
+<pre><code>public static class PingExtension</code></pre>-->
 <h2>Methods:</h2>
 <h3>Send Method</h3>
 <p>Sends a ping request to the specified address and returns a <code>PingSendStruct</code> object containing the results.</p>
