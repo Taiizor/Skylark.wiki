@@ -1,17 +1,6 @@
-<table>
-    <thead>
-        <tr>
-            <th>Class</th>
-            <th>Description</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td><code>Colorise</code></td>
-            <td>A static helper class that provides color blending functionality.</td>
-        </tr>
-    </tbody>
-</table>
+<h1>Colorise</h1>
+<p>A static helper class that provides color blending functionality.</p>
+
 <table>
     <thead>
         <tr>
