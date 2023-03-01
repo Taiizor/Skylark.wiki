@@ -41,4 +41,7 @@
 	<tr>
 		<td>FormatterAsync(object Format, params object[] Args)</td>
 		<td>Returns a task that asynchronously performs the Formatter method with specified arguments.</td>
-		<td>Format (object): The input string to be formatted. Args (params object[]): An array of arguments to be used
+		<td>Format (object): The input string to be formatted. Args (params object[]): An array of arguments to be used in the formatting operation.</td>
+		<td>Task&lt;string&gt;: A task that represents the asynchronous operation. The task result contains the formatted string.</td>
+	</tr>
+</table>
