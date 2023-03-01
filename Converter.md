@@ -1,8 +1,3 @@
-<!DOCTYPE html>
-<html>
-<head>
-	<title>Skylark.Helper.Converter Class</title>
-</head>
 <body>
 	<h1>Skylark.Helper.Converter Class</h1>
 	<p>The <code>Converter</code> class in the <code>Skylark.Helper</code> namespace provides methods to convert between different enumerations used in the Skylark library. The supported enumeration types are:</p>
