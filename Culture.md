@@ -135,7 +135,7 @@
   <tr>
     <td>All</td>
     <td>
-      <code>set</code> için: <code>CultureInfo.CurrentCulture</code>,
+      For <code>set</code>: <code>CultureInfo.CurrentCulture</code>,
       <code>CultureInfo.CurrentUICulture</code>,
       <code>CultureInfo.DefaultThreadCurrentCulture</code>,
       <code>CultureInfo.DefaultThreadCurrentUICulture</code>
