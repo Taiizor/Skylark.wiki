@@ -122,3 +122,33 @@
             <td>InstalledUIEnglishName</td>
             <td></td>
         </tr>
+
+
+
+
+
+<table>
+  <tr>
+    <th>Özellik</th>
+    <th>Değer</th>
+  </tr>
+  <tr>
+    <td>All</td>
+    <td>
+      <code>set</code> için: <code>CultureInfo.CurrentCulture</code>,
+      <code>CultureInfo.CurrentUICulture</code>,
+      <code>CultureInfo.DefaultThreadCurrentCulture</code>,
+      <code>CultureInfo.DefaultThreadCurrentUICulture</code>
+    </td>
+  </tr>
+  <tr>
+    <td>Current</td>
+    <td><code>CultureInfo.CurrentCulture</code></td>
+  </tr>
+  <tr>
+    <td>CurrentUI</td>
+    <td><code>CultureInfo.CurrentUICulture</code></td>
+  </tr>
+  <tr>
+    <td>ThreadCurrent</td>
+    <td><code>CultureInfo.DefaultThreadCurrentCulture</
