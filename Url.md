@@ -78,7 +78,7 @@ Console.WriteLine(decodedUrl); // Output: "https://www.example.com/search?q=skyl
 
 
 
-<h1>UrlExtension Sınıfı - Skylark.Standard.Helper Ad alanı</h1>
+<h1>UrlExtension Sınıfı - Skylark.Standard.Helper İsim alanı</h1>
 <p><code>Skylark.Standard.Extension.Url</code> isim alanı altında bulunan <code>UrlExtension</code> sınıfı, URL kodlama ve çözme işlemleri için genişletme yöntemleri sağlar.</p>
 <h2>Kod Örnekleri</h2>
 <p>Aşağıda, <code>UrlExtension</code> sınıfındaki tüm yöntemlerin örnek kullanımları verilmiştir:</p>
