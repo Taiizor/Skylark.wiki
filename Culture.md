@@ -205,35 +205,35 @@
 </table>
 
 
-	<table>
-	<ul>
-		<li><code>All</code>: Sets the current culture, current UI culture, default thread current culture, and default thread current UI culture to a specified culture.</li>
-		<li><code>Current</code>: Gets or sets the current culture.</li>
-		<li><code>CurrentUI</code>: Gets or sets the current UI culture.</li>
-		<li><code>ThreadCurrent</code>: Gets or sets the default thread current culture.</li>
-		<li><code>ThreadCurrentUI</code>: Gets or sets the default thread current UI culture.</li>
-		<li><code>Invariant</code>: Gets the culture that is culture-independent (invariant).</li>
-		<li><code>InstalledUI</code>: Gets the culture that is the default culture for the current user interface.</li>
-		<li><code>CurrentName</code>: Gets the name of the current culture.</li>
-		<li><code>CurrentUIName</code>: Gets the name of the current UI culture.</li>
-		<li><code>InvariantName</code>: Gets the name of the invariant culture.</li>
-		<li><code>InstalledUIName</code>: Gets the name of the installed UI culture.</li>
-		<li><code>ThreadCurrentName</code>: Gets the name of the default thread current culture.</li>
-		<li><code>ThreadCurrentUIName</code>: Gets the name of the default thread current UI culture.</li>
-		<li><code>CurrentNativeName</code>: Gets the native name of the current culture.</li>
-		<li><code>CurrentUINativeName</code>: Gets the native name of the current UI culture.</li>
-		<li><code>InvariantNativeName</code>: Gets the native name of the invariant culture.</li>
-		<li><code>InstalledUINativeName</code>: Gets the native name of the installed UI culture.</li>
-		<li><code>ThreadCurrentNativeName</code>: Gets the native name of the default thread current culture.</li>
-		<li><code>ThreadCurrentUINativeName</code>: Gets the native name of the default thread current UI culture.</li>
-		<li><code>CurrentDisplayName</code>: Gets the display name of the current culture.</li>
-		<li><code>CurrentUIDisplayName</code>: Gets the display name of the current UI culture.</li>
-		<li><code>InvariantDisplayName</code>: Gets the display name of the invariant culture.</li>
-		<li><code>InstalledUIDisplayName</code>: Gets the display name of the installed UI culture.</li>
-		<li><code>ThreadCurrentDisplayName</code>: Gets the display name of the default thread current culture.</li>
-		<li><code>ThreadCurrentUIDisplayName</code>: Gets the display name of the default thread current UI culture.</li>
-		<li><code>CurrentEnglishName</code>: Gets the English name of the current culture.</li>
-		<li><code>CurrentUIEnglishName</code>: Gets the English name of the current UI culture.</li>
-		<li><code>InvariantEnglishName</code>: Gets the English name of the invariant culture.</li>
-	</ul>
-	</table>
+<table>
+<ul>
+<li><code>All</code>: Sets the current culture, current UI culture, default thread current culture, and default thread current UI culture to a specified culture.</li>
+<li><code>Current</code>: Gets or sets the current culture.</li>
+<li><code>CurrentUI</code>: Gets or sets the current UI culture.</li>
+<li><code>ThreadCurrent</code>: Gets or sets the default thread current culture.</li>
+<li><code>ThreadCurrentUI</code>: Gets or sets the default thread current UI culture.</li>
+<li><code>Invariant</code>: Gets the culture that is culture-independent (invariant).</li>
+<li><code>InstalledUI</code>: Gets the culture that is the default culture for the current user interface.</li>
+<li><code>CurrentName</code>: Gets the name of the current culture.</li>
+<li><code>CurrentUIName</code>: Gets the name of the current UI culture.</li>
+<li><code>InvariantName</code>: Gets the name of the invariant culture.</li>
+<li><code>InstalledUIName</code>: Gets the name of the installed UI culture.</li>
+<li><code>ThreadCurrentName</code>: Gets the name of the default thread current culture.</li>
+<li><code>ThreadCurrentUIName</code>: Gets the name of the default thread current UI culture.</li>
+<li><code>CurrentNativeName</code>: Gets the native name of the current culture.</li>
+<li><code>CurrentUINativeName</code>: Gets the native name of the current UI culture.</li>
+<li><code>InvariantNativeName</code>: Gets the native name of the invariant culture.</li>
+<li><code>InstalledUINativeName</code>: Gets the native name of the installed UI culture.</li>
+<li><code>ThreadCurrentNativeName</code>: Gets the native name of the default thread current culture.</li>
+<li><code>ThreadCurrentUINativeName</code>: Gets the native name of the default thread current UI culture.</li>
+<li><code>CurrentDisplayName</code>: Gets the display name of the current culture.</li>
+<li><code>CurrentUIDisplayName</code>: Gets the display name of the current UI culture.</li>
+<li><code>InvariantDisplayName</code>: Gets the display name of the invariant culture.</li>
+<li><code>InstalledUIDisplayName</code>: Gets the display name of the installed UI culture.</li>
+<li><code>ThreadCurrentDisplayName</code>: Gets the display name of the default thread current culture.</li>
+<li><code>ThreadCurrentUIDisplayName</code>: Gets the display name of the default thread current UI culture.</li>
+<li><code>CurrentEnglishName</code>: Gets the English name of the current culture.</li>
+<li><code>CurrentUIEnglishName</code>: Gets the English name of the current UI culture.</li>
+<li><code>InvariantEnglishName</code>: Gets the English name of the invariant culture.</li>
+</ul>
+</table>
