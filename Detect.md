@@ -12,9 +12,9 @@
     <li><code>String</code>: Gets the string representation of the <code>Char</code> field.</li>
     <li><code>StringCross</code>: Gets the string representation of the <code>CharCross</code> field.</li>
 </ul>
-<h3>SEDT Enumeration</h3>
+<h3>DetectType Enumeration</h3>
 <p>The <code>SEDT</code> enumeration specifies the type of decimal separator character detected.</p>
-<pre><code>public enum SEDT
+<pre><code>public enum DetectType
 {
     Dot,
     None,
