@@ -25,19 +25,17 @@
 		<li><code>Convert(string Type, SESRPT Back = SESRPT.Jaccard)</code></li>
 		<li><code>Convert(string Type, SESLPT Back = SESLPT.Mixed)</code></li>
 		<li><code>Convert(string Type, SECWT Back = SECWT.None)</code></li>
-		<li><code>Check(string str1, string str2)</code></li>
-		<li><code>TryGetEnum&lt;TEnum&gt;(string value, out TEnum result)</code></li>
+		<!--<li><code>Check(string str1, string str2)</code></li>
+		<li><code>TryGetEnum&lt;TEnum&gt;(string value, out TEnum result)</code></li>-->
 	</ul>
 	<p>The <code>Check</code> method is a private helper method that checks if a given string matches an enumeration value.</p>
 	<p>The <code>TryGetEnum</code> method is a generic helper method that tries to parse a string into an enumeration value of the specified type.</p>
 	<h2>Example</h2>
 	<p>The following example demonstrates how to use the <code>Converter</code> class to convert a string to an enumeration value:</p>
-	<pre><code class="language-csharp">
-using Skylark.Enum;
+	<pre><code class="language-csharp">using Skylark.Enum;
 
 string input = "Bit";
 SEST result = Converter.Convert(input);
 
-Console.WriteLine(result); // Outputs "Bit"
-	</code></pre>
+Console.WriteLine(result); // Outputs "Bit"</code></pre>
 </body>
