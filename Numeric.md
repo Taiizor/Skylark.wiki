@@ -7,11 +7,11 @@
 <p>A static class for numeric operations and conversions.</p>
 <h4>Constants</h4>
 <ul>
-	<li>DefaultType = "Dot"</li>
+    <li>DefaultType = "Dot"</li>
 </ul>
 <h4>Fields</h4>
 <ul>
-	<li>Error = "Clear variable not selected."</li>
+    <li>Error = "Clear variable not selected."</li>
 </ul>
 <h4>Methods</h4>
 <h5>public static double ToDouble(string Value)</h5>
@@ -33,13 +33,14 @@
 <h5>public static string Numeral(object Value, bool Decimal = true, bool Fraction = true, int Digit = 2, char Number = '0', string Clear = DefaultType)</h5>
 <p>Formats the specified value as a string using the specified formatting options.</p>
 <ul>
-	<li>Value - The value to format.</li>
-	<li>Decimal - Whether to include the decimal part.</li>
-	<li>Fraction - Whether to include the fractional part.</li>
-	<li>Digit - The number of digits to include in the fractional part.</li>
-	<li>Number - The character to use as the placeholder for missing digits.</li>
-	<li>Clear - The clear numeric type to use.</li>
+    <li>Value - The value to format.</li>
+    <li>Decimal - Whether to include the decimal part.</li>
+    <li>Fraction - Whether to include the fractional part.</li>
+    <li>Digit - The number of digits to include in the fractional part.</li>
+    <li>Number - The character to use as the placeholder for missing digits.</li>
+    <li>Clear - The clear numeric type to use.</li>
 </ul>
 <h5>public static Task&lt;string&gt; NumeralAsync(object Value, bool Decimal = true, bool Fraction = true, int Digit = 2, char Number = '0', string Clear = DefaultType)</h5>
 <p>Asynchronously formats the specified value as a string using the specified formatting options.</p>
-<h5>public static string Numeral(object Value, bool Decimal = true, bool Fraction = true, int Digit = 2, char Number = '0', SECNT Clear = ClearType)</h5
+<h5>
+public static string Numeral(object Value, bool Decimal = true, bool Fraction = true, int Digit = 2, char Number = '0', SECNT Clear = ClearType)</h5
