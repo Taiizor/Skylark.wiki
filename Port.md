@@ -1,100 +1,62 @@
-# PortExtension Class
+<h1>PortExtension Class</h1>
 
-`PortExtension` class provides extension methods for working with ports in .NET applications.
+<p>The PortExtension class is a collection of static methods that extend the functionality of the <code>System.Net.Sockets</code> namespace. It provides methods for retrieving information about a specific port or multiple ports, and scanning a single or multiple ports for connectivity.</p>
 
-## Namespace
+<h2>Namespace</h2>
 
-`Skylark.Standard.Extension.Port`
+<p><code>Skylark.Standard.Extension.Port</code></p>
 
-## Methods
+<h2>Methods</h2>
 
-### Info(int Port = MPPM.Port) : string
+<h3>Info</h3>
 
-Returns the protocol associated with the specified port number.
+<p>Returns information about a specific port.</p>
 
-#### Parameters
+<h4>Signatures</h4>
 
-- `Port` (optional): An integer value representing the port number. If not specified, the default value `MPPM.Port` will be used.
+<ul>
+  <li><code>public static string Info(int Port = PortManage.Port)</code></li>
+  <li><code>public static Task&lt;string&gt; InfoAsync(int Port = PortManage.Port)</code></li>
+  <li><code>public static Dictionary&lt;int, string&gt; Info(int[] Ports = null)</code></li>
+  <li><code>public static Task&lt;Dictionary&lt;int, string&gt;&gt; InfoAsync(int[] Ports = null)</code></li>
+</ul>
 
-#### Returns
+<h4>Parameters</h4>
 
-A string value representing the protocol associated with the specified port number.
+<ul>
+  <li><code>Port</code>: An integer representing the port number to retrieve information for. Default value is <code>PortManage.Port</code>.</li>
+  <li><code>Ports</code>: An array of integers representing the port numbers to retrieve information for. If null, all available ports will be retrieved. Default value is <code>null</code>.</li>
+</ul>
 
-#### Exceptions
+<h4>Returns</h4>
 
-- `Skylark.Exception`: If an error occurs while processing.
+<ul>
+  <li><code>string</code>: A string representing information about the specified port.</li>
+  <li><code>Task&lt;string&gt;</code>: A task that returns a string representing information about the specified port.</li>
+  <li><code>Dictionary&lt;int, string&gt;</code>: A dictionary where the keys are integers representing the port numbers and the values are strings representing information about the corresponding ports.</li>
+  <li><code>Task&lt;Dictionary&lt;int, string&gt;&gt;</code>: A task that returns a dictionary where the keys are integers representing the port numbers and the values are strings representing information about the corresponding ports.</li>
+</ul>
 
-### InfoAsync(int Port = MPPM.Port) : Task&lt;string&gt;
+<h3>Scan</h3>
 
-Returns the protocol associated with the specified port number asynchronously.
+<p>Scans a single port for connectivity.</p>
 
-#### Parameters
+<h4>Signatures</h4>
 
-- `Port` (optional): An integer value representing the port number. If not specified, the default value `MPPM.Port` will be used.
+<ul>
+  <li><code>public static PortType Scan(string Address = PortManage.Address, int Port = PortManage.Port, int Timeout = PortManage.Timeout)</code></li>
+  <li><code>public static Task&lt;PortType&gt; ScanAsync(string Address = PortManage.Address, int Port = PortManage.Port, int Timeout = PortManage.Timeout)</code></li>
+</ul>
 
-#### Returns
+<h4>Parameters</h4>
 
-A `Task<string>` representing the asynchronous operation that returns a string value representing the protocol associated with the specified port number.
+<ul>
+  <li><code>Address</code>: A string representing the IP address or hostname to scan the port on. Default value is <code>PortManage.Address</code>.</li>
+  <li><code>Port</code>: An integer representing the port number to scan. Default value is <code>PortManage.Port</code>.</li>
+  <li><code>Timeout</code>: An integer representing the number of milliseconds to wait for a connection. Default value is <code>PortManage.Timeout</code>.</li>
+</ul>
 
-#### Exceptions
+<h4>Returns</h4>
 
-- `Skylark.Exception`: If an error occurs while processing.
-
-### Info(int[] Ports = null) : Dictionary&lt;int, string&gt;
-
-Returns a dictionary that maps port numbers to the protocols associated with the specified port numbers.
-
-#### Parameters
-
-- `Ports` (optional): An array of integer values representing the port numbers. If not specified, the default value `MPPM.Ports` will be used.
-
-#### Returns
-
-A dictionary that maps port numbers to the protocols associated with the specified port numbers.
-
-#### Exceptions
-
-- `Skylark.Exception`: If an error occurs while processing.
-
-### InfoAsync(int[] Ports = null) : Task&lt;Dictionary&lt;int, string&gt;&gt;
-
-Returns a dictionary that maps port numbers to the protocols associated with the specified port numbers asynchronously.
-
-#### Parameters
-
-- `Ports` (optional): An array of integer values representing the port numbers. If not specified, the default value `MPPM.Ports` will be used.
-
-#### Returns
-
-A `Task<Dictionary<int, string>>` representing the asynchronous operation that returns a dictionary that maps port numbers to the protocols associated with the specified port numbers.
-
-#### Exceptions
-
-- `Skylark.Exception`: If an error occurs while processing.
-
-### Scan(string Address = MPPM.Address, int Port = MPPM.Port, int Timeout = MPPM.Timeout) : PortType
-
-Scans the specified port on the specified host to determine whether it is open or closed.
-
-#### Parameters
-
-- `Address` (optional): A string value representing the host to scan. If not specified, the default value `MPPM.Address` will be used.
-- `Port` (optional): An integer value representing the port number to scan. If not specified, the default value `MPPM.Port` will be used.
-- `Timeout` (optional): An integer value representing the timeout in milliseconds for the scan operation. If not specified, the default value `MPPM.Timeout` will be used.
-
-#### Returns
-
-A `PortType` value representing the status of the specified port on the specified host.
-
-#### Exceptions
-
-- None.
-
-### ScanAsync(string Address = MPPM.Address, int Port = MPPM.Port, int Timeout = MPPM.Timeout) : Task&lt;PortType&gt;
-
-Scans the specified port on the specified host to determine whether it is open or closed asynchronously.
-
-#### Parameters
-
-- `Address` (optional): A string value representing the host to scan. If not specified, the default value `MPPM.Address` will be used.
-- `Port` (optional): An integer value
+<ul>
+  <li><code>PortType</code>: A <code>PortType</code> enumeration representing the state of the port (<code>Open</code>
