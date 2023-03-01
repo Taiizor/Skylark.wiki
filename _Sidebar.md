@@ -45,7 +45,7 @@
 * [Length](/Taiizor/Skylark/wiki/Length)
     * [Text](/Taiizor/Skylark/wiki/Length#Text)
     * [Clamp](/Taiizor/Skylark/wiki/Length#Clamp)
-    * [Parameter](/Taiizor/Skylark/wiki/Board#Parameter)
+    * [Parameter](/Taiizor/Skylark/wiki/Length#Parameter)
 * [Format](/Taiizor/Skylark/wiki/Format)
 * [Culture](/Taiizor/Skylark/wiki/Culture)
 * [Colorise](/Taiizor/Skylark/wiki/Colorise)
