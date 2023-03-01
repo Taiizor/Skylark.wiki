@@ -1,3 +1,6 @@
+<h3>Culture</h3>
+<p>A helper class for getting information about current and installed cultures.</p>
+
 <table>
     <thead>
         <tr>
