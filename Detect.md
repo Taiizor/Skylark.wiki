@@ -68,34 +68,36 @@
 
 <h2>Example Usage</h2>
 <p>The following example demonstrates how to use the <code>Detect</code> class to determine the decimal separator character and corresponding enumeration value in the current culture:</p>
-<pre><code>using SEDT = Skylark.Enum.DetectType;
+<pre><code>using Skylark.Helper;
+using Skylark.Enum;
 
-namespace Skylark.Helper
+class Program
 {
-    public static class Detect
+    static void Main()
     {
-        public static char Char => Formula.Contains('.') ? '.' : ',';
+        // Detect the decimal separator character
+        char decimalSeparator = Detect.Char;
+        Console.WriteLine($"Decimal separator: {decimalSeparator}");
 
-        public static char CharCross => Char == '.' ? ',' : '.';
+        // Detect the opposite decimal separator character
+        char oppositeDecimalSeparator = Detect.CharCross;
+        Console.WriteLine($"Opposite decimal separator: {oppositeDecimalSeparator}");
 
-        public static SEDT Enum => Char switch
-        {
-            '.' =&gt; SEDT.Dot,
-            ',' =&gt; SEDT.Comma,
-            _ =&gt; SEDT.None,
-        };
+        // Detect the decimal separator as an Enum value
+        DetectType decimalSeparatorEnum = Detect.Enum;
+        Console.WriteLine($"Decimal separator Enum: {decimalSeparatorEnum}");
 
-        public static SEDT EnumCross => CharCross switch
-        {
-            '.' =&gt; SEDT.Dot,
-            ',' =&gt; SEDT.Comma,
-            _ =&gt; SEDT.None,
-        };
+        // Detect the opposite decimal separator as an Enum value
+        DetectType oppositeDecimalSeparatorEnum = Detect.EnumCross;
+        Console.WriteLine($"Opposite decimal separator Enum: {oppositeDecimalSeparatorEnum}");
 
-        public static string String => $"{Char}";
+        // Get the decimal separator as a string
+        string decimalSeparatorString = Detect.String;
+        Console.WriteLine($"Decimal separator string: {decimalSeparatorString}");
 
-        public static string StringCross => $"{CharCross}";
-
-        private static string Formula => $"{10 / 3f}";
+        // Get the opposite decimal separator as a string
+        string oppositeDecimalSeparatorString = Detect.StringCross;
+        Console.WriteLine($"Opposite decimal separator string: {oppositeDecimalSeparatorString}");
     }
+}
 }</code></pre>
