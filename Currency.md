@@ -1,5 +1,5 @@
-<h1>Skylark.Standard.Helper.Currency</h1>
-<p>The Skylark.Standard.Helper.Currency class provides methods to retrieve information about the currency used in the current culture.</p>
+<h1>Currency Class - Skylark.Standard.Helper Namespace</h1>
+<p>The <code>Currency</code> class provides methods to retrieve information about the currency used in the current culture.</p>
 <h2>Properties</h2>
 <ul>
     <li><b>Symbol:</b> The symbol for the currency used in the current culture.</li>
