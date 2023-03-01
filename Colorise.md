@@ -14,14 +14,14 @@
         <tr>
             <td><code>ToBlend</code></td>
             <td>Returns a blended color value that is the average of two given colors.</td>
-            <td><code>RGB (SSCCS):</code> The first color to blend. <code>Other (SSCCS):</code> The second color to blend.</td>
+            <td><code>RGB (ColoriseStruct):</code> The first color to blend. <code>Other (ColoriseStruct):</code> The second color to blend.</td>
             <td><code>SSCCS:</code> A blended color value that is the average of <code>RGB</code> and <code>Other</code>.</td>
         </tr>
         <tr>
             <td><code>ToBlendAsync</code></td>
             <td>Returns a task that asynchronously computes a blended color value that is the average of two given colors.</td>
-            <td><code>RGB (SSCCS):</code> The first color to blend. <code>Other (SSCCS):</code> The second color to blend.</td>
-            <td><code>Task&lt;SSCCS&gt;:</code> A task that returns a blended color value that is the average of <code>RGB</code> and <code>Other</code>.</td>
+            <td><code>RGB (ColoriseStruct):</code> The first color to blend. <code>Other (ColoriseStruct):</code> The second color to blend.</td>
+            <td><code>Task&lt;ColoriseStruct&gt;:</code> A task that returns a blended color value that is the average of <code>RGB</code> and <code>Other</code>.</td>
         </tr>
     </tbody>
 </table>
