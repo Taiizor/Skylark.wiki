@@ -55,6 +55,7 @@
     * [ToBlendAsync](/Taiizor/Skylark/wiki/Colorise#ToBlendAsync)
     * [BlendToAvg](/Taiizor/Skylark/wiki/Colorise#BlendToAvg)
 * [Numeric](/Taiizor/Skylark/wiki/Numeric)
+    * [Methods](/Taiizor/Skylark/wiki/Numeric#Methods)
 * [Currency](/Taiizor/Skylark/wiki/Currency)
     * [Properties](/Taiizor/Skylark/wiki/Currency#Properties)
     * [Methods](/Taiizor/Skylark/wiki/Currency#Methods)
