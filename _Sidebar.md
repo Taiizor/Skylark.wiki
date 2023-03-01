@@ -50,6 +50,7 @@
 * [Format](/Taiizor/Skylark/wiki/Format)
     * [Methods](/Taiizor/Skylark/wiki/Format#Methods)
 * [Culture](/Taiizor/Skylark/wiki/Culture)
+    * [Methods](/Taiizor/Skylark/wiki/Culture#Methods)
 * [Colorise](/Taiizor/Skylark/wiki/Colorise)
     * [ToBlend](/Taiizor/Skylark/wiki/Colorise#ToBlend)
     * [ToBlendAsync](/Taiizor/Skylark/wiki/Colorise#ToBlendAsync)
