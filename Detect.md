@@ -31,14 +31,9 @@
     Comma
 }</code></pre>
 <h2>Properties</h2>
-<p>
-    <code>Char</code>
-</p>
+<p><code>Char</code></p>
 <p>Returns the separator character used in numerical values. If the separator character is a dot ('.'), returns '.'; otherwise, returns ','.</p>
-<pre>
-	<code>public static char Char =&gt; Formula.Contains('.') ? '.' : ',';
-</code>
-</pre>
+<pre><code>public static char Char =&gt; Formula.Contains('.') ? '.' : ',';</code></pre>
 <p>
     <code>CharCross</code>
 </p>
