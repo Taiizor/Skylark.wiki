@@ -212,5 +212,21 @@ string result = await task;</code></pre>
 <p>Scans multiple ports on a remote host to check if they are open or closed.</p>
 <h4>Parameters</h4>
 <ul>
-	<li><strong>Address</strong>: A string representing the IP address of the remote host. Optional parameter with default value of <code>PortManage.Address</code>.</li>
-	<li><strong>Ports</strong>: An integer array representing the port numbers to scan. Optional parameter with default value of <
+    <li><strong>Address</strong>: A string representing the IP address of the remote host. Optional parameter with default value of <code>PortManage.Address</code>.</li>
+    <li><strong>Ports</strong>: An integer array representing the port numbers to scan. Optional parameter with default value of <code>null</code>, which means all ports defined in <code>PortManage.Ports</code> will be scanned.</li>
+    <li><strong>Timeout</strong>: An integer representing the timeout in milliseconds. Optional parameter with default value of <code>PortManage.Timeout</code>.</li>
+</ul>
+
+<p>The <code>Scan</code> method returns a value of type <code>PortType</code> which indicates whether the specified port is open or closed. The <code>ScanMultiple</code> method returns a <code>Dictionary</code> with keys representing the port numbers and values representing the port types.</p>
+
+<p>The <code>InfoAsync</code> and <code>ScanAsync</code> methods are asynchronous versions of the <code>Info</code> and <code>Scan</code> methods, respectively. They return <code>Task</code> objects that can be awaited.</p>
+
+<p>Example usage:</p>
+
+<pre><code>Dictionary&lt;int, PortType&gt; result = PortExtension.ScanMultiple("127.0.0.1", new int[] { 80, 443, 8080 });
+foreach (KeyValuePair&lt;int, PortType&gt; pair in result)
+{
+    Console.WriteLine("Port {0}: {1}", pair.Key, pair.Value);
+}</code></pre>
+
+<p>This code scans ports 80, 443, and 8080 on the local machine and prints the results.</p>
