@@ -84,19 +84,13 @@
     <code>StringCross</code>
 </p>
 <p>Returns a string representation of the opposite separator character of the one used in numerical values. If the separator character is a dot ('.'), returns ","; otherwise, returns ".".</p>
-<pre>
-	<code>public static string StringCross =&gt; $"{CharCross}";
-</code>
-</pre>
+<pre><code>public static string StringCross =&gt; $"{CharCross}";</code></pre>
 <h2>Methods</h2>
 <p>
     <code>private static string Formula</code>
 </p>
 <p>Returns a string representation of a division formula, used to determine the separator character used in numerical values.</p>
-<pre>
-	<code>private static string Formula =&gt; $"{10 / 3f}";
-</code>
-</pre>
+<pre><code>private static string Formula =&gt; $"{10 / 3f}";</code></pre>
 <h2>Example Usage</h2>
 <p>The following example demonstrates how to use the <code>Detect</code> class to determine the decimal separator character and corresponding enumeration value in the current culture: </p>
 <pre><code>// Detect the decimal separator character
