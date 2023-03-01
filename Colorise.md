@@ -1,5 +1,5 @@
 <h1>Colorise Class - Skylark.Standard.Helper Namespace</h1>
-<p>A static helper class that provides color blending functionality.</p>
+<p>The <code>Colorise</code> class that provides color blending functionality.</p>
 <h2>Methods</h2>
 <h3>ToBlend</h3>
 <p>Blends the given color with another color.</p>
