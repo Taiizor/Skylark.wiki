@@ -26,4 +26,18 @@
 <pre><code>public static Task&lt;string&gt; PinAsync(string Value, string Back, int Length)
 </code></pre>
 <p><code>Feed(string Value, string Back, int MinLength, int MaxLength):</code></p>
-<p>Returns a new string that is equivalent to the specified <code>Back</code> string if the length of the specified <code>Value</code> string is less than the specified <code>MinLength</code> or greater than the specified <code>MaxLength</code>. Otherwise, returns the specified <
+<p>Returns a new string that is equivalent to the specified <code>Back</code> string if the length of the specified <code>Value</code> string is less than the specified <code>MinLength</code> or greater than the specified <code>MaxLength</code>. Otherwise, returns the specified <code>Value</code> string.</p>
+
+<pre><code>public static string Feed(string Value, string Back, int MinLength, int MaxLength)
+</code></pre>
+<p><code>FeedAsync(string Value, string Back, int MinLength, int MaxLength):</code></p>
+<p>Returns a task that asynchronously computes a new string that is equivalent to the specified <code>Back</code> string if the length of the specified <code>Value</code> string is less than the specified <code>MinLength</code> or greater than the specified <code>MaxLength</code>. Otherwise, returns the specified <code>Value</code> string.</p>
+<pre><code>public static Task&lt;string&gt; FeedAsync(string Value, string Back, int MinLength, int MaxLength)
+</code></pre>
+<h3>Example Usage</h3>
+<pre><code>string myString = "Hello, World!";
+string cutString = Adaptation.Cut(myString, 5); // Returns "Hello"
+string addString = Adaptation.Add(myString, '*', 15); // Returns "Hello, World!***"
+string pinString = Adaptation.Pin(myString, "Goodbye", 10); // Returns "Hello, Wo"
+string feedString = Adaptation.Feed(myString, "Goodbye", 5, 15); // Returns "Hello, World!"</code></pre>
+<p>Note that the asynchronous methods are not used in this example, but can be used in the same way as the synchronous methods.</p>
