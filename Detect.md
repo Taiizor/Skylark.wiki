@@ -1,4 +1,4 @@
-<h1>Detect Class</h1>
+<h1>Detect Class - Skylark.Helper Namespace</h1>
 <p>The <code>Detect</code> class provides static methods and properties for detecting the decimal separator character in the current culture.</p>
 <h2>Namespace</h2>
 <p>The <code>Detect</code> class is defined within the <code>Skylark.Helper</code> namespace.</p>
