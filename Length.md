@@ -29,7 +29,7 @@ string Parameter(string Value, string Back)
 int Clamp(int Value, int MinValue, int MaxValue)
 </pre>
 
-<h3>Dependencies</h3>
+<!--<h3>Dependencies</h3>
 <p>
     The <code>Length</code> class depends on the <code>Skymath.Clamp</code> function from the <code>Skylark.Helper</code> namespace.
 </p>
@@ -42,4 +42,4 @@ using SHS = Skylark.Helper.Skymath;
 </p>
 <pre>
 using SMI = Skylark.Manage.Internal;
-</pre>
+</pre>-->
