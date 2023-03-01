@@ -16,8 +16,8 @@
 <p>The <code>SEDT</code> enumeration specifies the type of decimal separator character detected.</p>
 <pre><code>public enum SEDT
 {
-    None,
     Dot,
+    None,
     Comma
 }
 </code></pre>
