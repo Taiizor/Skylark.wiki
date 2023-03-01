@@ -54,6 +54,7 @@
 * [Culture](/Taiizor/Skylark/wiki/Culture)
     * [Methods](/Taiizor/Skylark/wiki/Culture#Methods)
 * [Colorise](/Taiizor/Skylark/wiki/Colorise)
+    * [Methods](/Taiizor/Skylark/wiki/Colorise#Methods)
     * [ToBlend](/Taiizor/Skylark/wiki/Colorise#ToBlend)
     * [ToBlendAsync](/Taiizor/Skylark/wiki/Colorise#ToBlendAsync)
     * [BlendToAvg](/Taiizor/Skylark/wiki/Colorise#BlendToAvg)
