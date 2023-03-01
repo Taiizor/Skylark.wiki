@@ -125,8 +125,8 @@
 </div>
 <p><strong>See also</strong></p>
 <ul>
-<li><a href="/wiki/LINQ" title="LINQ">LINQ</a></li>
-<li><a href="/wiki/Functional_programming" title="Functional programming">Functional programming</a></li>
-<li><a href="/wiki/Higher-order_function" title="Higher-order function">Higher-order function</a></li>
-<li><a href="/wiki/Lambda_calculus" title="Lambda calculus">Lambda calculus</a></li>
+<li><a href="/Taiizor/Skylark/wiki/LINQ" title="LINQ">LINQ</a></li>
+<li><a href="/Taiizor/Skylark/wiki/Functional_programming" title="Functional programming">Functional programming</a></li>
+<li><a href="/Taiizor/Skylark/wiki/Higher-order_function" title="Higher-order function">Higher-order function</a></li>
+<li><a href="/Taiizor/Skylark/wiki/Lambda_calculus" title="Lambda calculus">Lambda calculus</a></li>
 </ul>
