@@ -27,7 +27,6 @@
 </code></pre>
 <p><code>Feed(string Value, string Back, int MinLength, int MaxLength):</code></p>
 <p>Returns a new string that is equivalent to the specified <code>Back</code> string if the length of the specified <code>Value</code> string is less than the specified <code>MinLength</code> or greater than the specified <code>MaxLength</code>. Otherwise, returns the specified <code>Value</code> string.</p>
-
 <pre><code>public static string Feed(string Value, string Back, int MinLength, int MaxLength)
 </code></pre>
 <p><code>FeedAsync(string Value, string Back, int MinLength, int MaxLength):</code></p>
