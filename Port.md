@@ -176,4 +176,6 @@ string result = await task;</code></pre>
 <blockquote>
   <p><strong>Returns</strong></p>
   <ul>
-    <li>A <see cref="System.Collections.Generic.Dictionary{TKey, TValue}"/> object that
+    <li>A <see cref="System.Collections.Generic.Dictionary{TKey, TValue}"/> object that contains the key-value pairs representing the properties and their values of the specified object.</li>
+  </ul>
+</blockquote>
