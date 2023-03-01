@@ -16,6 +16,8 @@
     * [Code Examples](/Taiizor/Skylark/wiki/Url#Code-Examples)
     * [Encode](/Taiizor/Skylark/wiki/Url#EncodeString-Url--MUUMUrl)
     * [EncodeAsync](/Taiizor/Skylark/wiki/Url#EncodeAsyncString-Url--MUUMUrl)
+    * [Decode](/Taiizor/Skylark/wiki/Url#DecodeString-Url--MUUMUrl)
+    * [DecodeAsync](/Taiizor/Skylark/wiki/Url#DecodeAsyncString-Url--MUUMUrl)
 * [Web](/Taiizor/Skylark/wiki/Web)
 * [Ping](/Taiizor/Skylark/wiki/Ping)
 * [Port](/Taiizor/Skylark/wiki/Port)
