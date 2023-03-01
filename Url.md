@@ -70,8 +70,7 @@ Console.WriteLine(encodedUrl); // Output: "https%3A%2F%2Fwww.example.com%2Fsearc
 <h4>Return Value</h4>
 <p>The decoded URL.</p>
 <h4>Code Example</h4>
-<pre><code>
-string encodedUrl = "https%3A%2F%2Fwww.example.com%2Fsearch%3Fq%3Dskylark";
+<pre><code>string encodedUrl = "https%3A%2F%2Fwww.example.com%2Fsearch%3Fq%3Dskylark";
 string decodedUrl = UrlExtension.Decode(encodedUrl);
 Console.WriteLine(decodedUrl); // Output: "https://www.example.com/search?q=skylark"
 </code></pre>
