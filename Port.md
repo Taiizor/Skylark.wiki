@@ -1,62 +1,114 @@
+<!-- Wiki Page for PortExtension class -->
 <h1>PortExtension Class</h1>
 
-<p>The PortExtension class is a collection of static methods that extend the functionality of the <code>System.Net.Sockets</code> namespace. It provides methods for retrieving information about a specific port or multiple ports, and scanning a single or multiple ports for connectivity.</p>
+<p><code>PortExtension</code> is a static class that provides extension methods for <code>System.Net.Sockets</code> namespace.</p>
 
-<h2>Namespace</h2>
+<h2>Properties</h2>
 
-<p><code>Skylark.Standard.Extension.Port</code></p>
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Description</th>
+            <th>Type</th>
+            <th>Access Modifier</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><code>None</code></td>
+            <td>Specifies no access to the port.</td>
+            <td><code>int</code></td>
+            <td>Public</td>
+        </tr>
+    </tbody>
+</table>
 
 <h2>Methods</h2>
 
-<h3>Info</h3>
+<h3><code>Info</code></h3>
 
-<p>Returns information about a specific port.</p>
-
-<h4>Signatures</h4>
-
-<ul>
-  <li><code>public static string Info(int Port = PortManage.Port)</code></li>
-  <li><code>public static Task&lt;string&gt; InfoAsync(int Port = PortManage.Port)</code></li>
-  <li><code>public static Dictionary&lt;int, string&gt; Info(int[] Ports = null)</code></li>
-  <li><code>public static Task&lt;Dictionary&lt;int, string&gt;&gt; InfoAsync(int[] Ports = null)</code></li>
-</ul>
+<p>Returns the information about a given port.</p>
 
 <h4>Parameters</h4>
 
-<ul>
-  <li><code>Port</code>: An integer representing the port number to retrieve information for. Default value is <code>PortManage.Port</code>.</li>
-  <li><code>Ports</code>: An array of integers representing the port numbers to retrieve information for. If null, all available ports will be retrieved. Default value is <code>null</code>.</li>
-</ul>
+<ol>
+    <li><code>Port</code> (Optional, Default = <code>PortManage.Port</code>): The port to get information for.</li>
+</ol>
 
 <h4>Returns</h4>
 
-<ul>
-  <li><code>string</code>: A string representing information about the specified port.</li>
-  <li><code>Task&lt;string&gt;</code>: A task that returns a string representing information about the specified port.</li>
-  <li><code>Dictionary&lt;int, string&gt;</code>: A dictionary where the keys are integers representing the port numbers and the values are strings representing information about the corresponding ports.</li>
-  <li><code>Task&lt;Dictionary&lt;int, string&gt;&gt;</code>: A task that returns a dictionary where the keys are integers representing the port numbers and the values are strings representing information about the corresponding ports.</li>
-</ul>
+<p>The information about the given port as a <code>string</code>.</p>
 
-<h3>Scan</h3>
-
-<p>Scans a single port for connectivity.</p>
-
-<h4>Signatures</h4>
+<h4>Exceptions</h4>
 
 <ul>
-  <li><code>public static PortType Scan(string Address = PortManage.Address, int Port = PortManage.Port, int Timeout = PortManage.Timeout)</code></li>
-  <li><code>public static Task&lt;PortType&gt; ScanAsync(string Address = PortManage.Address, int Port = PortManage.Port, int Timeout = PortManage.Timeout)</code></li>
+    <li><code>Exception</code>: If an exception occurs while getting the information.</li>
 </ul>
+
+<h4>Example</h4>
+
+<pre><code>PortExtension.Info(80);
+//Returns "http"
+</code></pre>
+
+<h3><code>InfoAsync</code></h3>
+
+<p>Returns the information about a given port asynchronously.</p>
 
 <h4>Parameters</h4>
 
-<ul>
-  <li><code>Address</code>: A string representing the IP address or hostname to scan the port on. Default value is <code>PortManage.Address</code>.</li>
-  <li><code>Port</code>: An integer representing the port number to scan. Default value is <code>PortManage.Port</code>.</li>
-  <li><code>Timeout</code>: An integer representing the number of milliseconds to wait for a connection. Default value is <code>PortManage.Timeout</code>.</li>
-</ul>
+<ol>
+    <li><code>Port</code> (Optional, Default = <code>PortManage.Port</code>): The port to get information for.</li>
+</ol>
 
 <h4>Returns</h4>
 
+<p>The information about the given port as a <code>string</code> wrapped in a <code>Task</code>.</p>
+
+<h4>Exceptions</h4>
+
 <ul>
-  <li><code>PortType</code>: A <code>PortType</code> enumeration representing the state of the port (<code>Open</code>
+    <li><code>Exception</code>: If an exception occurs while getting the information.</li>
+</ul>
+
+<h4>Example</h4>
+
+<pre><code>await PortExtension.InfoAsync(80);
+//Returns "http"
+</code></pre>
+
+<h3><code>Info</code></h3>
+
+<p>Returns the information about a list of given ports.</p>
+
+<h4>Parameters</h4>
+
+<ol>
+    <li><code>Ports</code> (Optional, Default = <code>PortManage.Ports</code>): The list of ports to get information for.</li>
+</ol>
+
+<h4>Returns</h4>
+
+<p>A <code>Dictionary&lt;int, string&gt;</code> containing the information about the given ports.</p>
+
+<h4>Exceptions</h4>
+
+<ul>
+    <li><code>Exception</code>: If an exception occurs while getting the information.</li>
+</ul>
+
+<h4>Example</h4>
+
+<pre><code>PortExtension.Info(new int[] { 80, 443 });
+//Returns { { 80, "http" }, { 443, "https" } }
+</code></pre>
+
+<h3><code>InfoAsync</code></h3>
+
+<p>Returns the information about a list of given ports asynchronously.</p>
+
+<h4>Parameters</h4>
+
+<ol>
+    <li><code>Ports</code> (Optional, Default = <code>PortManage.Ports</code>): The list of ports to
