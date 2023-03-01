@@ -124,4 +124,10 @@ foreach (int number in fibonacciNumbers)
 	<p>A task that generates an array of <code>decimal</code> type Fibonacci numbers.</p>
 	<h4>Examples</h4>
 	<p>Get the first 10 Fibonacci numbers asynchronously:</p>
-	<pre><code>decimal[] result = await Skylark
+	<pre><code>decimal[] result = await Skylark.Standard.Helper.Fibonacci.DecimalAsync(10);</code></pre>
+	<p>Get the first 20 Fibonacci numbers synchronously:</p>
+	<pre><code>long[] result = Skylark.Standard.Helper.Fibonacci.Long(20);</code></pre>
+	<p>Get the first 30 Fibonacci numbers asynchronously:</p>
+	<pre><code>int[] result = await Skylark.Standard.Helper.Fibonacci.IntAsync(30);</code></pre>
+</body>
+</html>
