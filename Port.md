@@ -179,3 +179,38 @@ string result = await task;</code></pre>
     <li>A <see cref="System.Collections.Generic.Dictionary{TKey, TValue}"/> object that contains the key-value pairs representing the properties and their values of the specified object.</li>
   </ul>
 </blockquote>
+
+<h3>InfoAsync</h3>
+<p>Retrieves information about network ports.</p>
+<h4>Parameters</h4>
+<ul>
+	<li><strong>Ports</strong>: An integer array of port numbers. Optional parameter with default value of <code>null</code>.</li>
+</ul>
+<h4>Returns</h4>
+<p>A <code>Task&lt;Dictionary&lt;int, string&gt;&gt;</code> object that represents the asynchronous operation. The dictionary contains port numbers as keys and their corresponding information as values.</p>
+<h3>Scan</h3>
+<p>Scans a single port on a remote host to check if it is open or closed.</p>
+<h4>Parameters</h4>
+<ul>
+	<li><strong>Address</strong>: A string representing the IP address of the remote host. Optional parameter with default value of <code>PortManage.Address</code>.</li>
+	<li><strong>Port</strong>: An integer representing the port number to scan. Optional parameter with default value of <code>PortManage.Port</code>.</li>
+	<li><strong>Timeout</strong>: An integer representing the timeout value in milliseconds. Optional parameter with default value of <code>PortManage.Timeout</code>.</li>
+</ul>
+<h4>Returns</h4>
+<p>A <code>PortType</code> enum value that represents the status of the scanned port (<code>PortType.Open</code> for open and <code>PortType.Close</code> for closed).</p>
+<h3>ScanAsync</h3>
+<p>Scans a single port on a remote host to check if it is open or closed asynchronously.</p>
+<h4>Parameters</h4>
+<ul>
+	<li><strong>Address</strong>: A string representing the IP address of the remote host. Optional parameter with default value of <code>PortManage.Address</code>.</li>
+	<li><strong>Port</strong>: An integer representing the port number to scan. Optional parameter with default value of <code>PortManage.Port</code>.</li>
+	<li><strong>Timeout</strong>: An integer representing the timeout value in milliseconds. Optional parameter with default value of <code>PortManage.Timeout</code>.</li>
+</ul>
+<h4>Returns</h4>
+<p>A <code>Task&lt;PortType&gt;</code> object that represents the asynchronous operation. The <code>PortType</code> enum value represents the status of the scanned port (<code>PortType.Open</code> for open and <code>PortType.Close</code> for closed).</p>
+<h3>ScanMultiple</h3>
+<p>Scans multiple ports on a remote host to check if they are open or closed.</p>
+<h4>Parameters</h4>
+<ul>
+	<li><strong>Address</strong>: A string representing the IP address of the remote host. Optional parameter with default value of <code>PortManage.Address</code>.</li>
+	<li><strong>Ports</strong>: An integer array representing the port numbers to scan. Optional parameter with default value of <
