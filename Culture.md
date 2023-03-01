@@ -129,8 +129,8 @@
 
 <table>
   <tr>
-    <th>Özellik</th>
-    <th>Değer</th>
+    <th>Property</th>
+    <th>Value</th>
   </tr>
   <tr>
     <td>All</td>
