@@ -73,23 +73,23 @@ class Program
 		// Detect the decimal separator character
 		char decimalSeparator = Detect.Char;
 		Console.WriteLine($"Decimal separator: {decimalSeparator}");
-
+		
 		// Detect the opposite decimal separator character
 		char oppositeDecimalSeparator = Detect.CharCross;
 		Console.WriteLine($"Opposite decimal separator: {oppositeDecimalSeparator}");
-
+		
 		// Detect the decimal separator as an Enum value
 		DetectType decimalSeparatorEnum = Detect.Enum;
 		Console.WriteLine($"Decimal separator Enum: {decimalSeparatorEnum}");
-
+		
 		// Detect the opposite decimal separator as an Enum value
 		DetectType oppositeDecimalSeparatorEnum = Detect.EnumCross;
 		Console.WriteLine($"Opposite decimal separator Enum: {oppositeDecimalSeparatorEnum}");
-
+		
 		// Get the decimal separator as a string
 		string decimalSeparatorString = Detect.String;
 		Console.WriteLine($"Decimal separator string: {decimalSeparatorString}");
-
+		
 		// Get the opposite decimal separator as a string
 		string oppositeDecimalSeparatorString = Detect.StringCross;
 		Console.WriteLine($"Opposite decimal separator string: {oppositeDecimalSeparatorString}");
