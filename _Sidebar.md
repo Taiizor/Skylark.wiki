@@ -22,6 +22,7 @@
 * [Word](/Taiizor/Skylark/wiki/Word)
 * [Color](/Taiizor/Skylark/wiki/Color)
 * [Speed](/Taiizor/Skylark/wiki/Speed)
+* [Browser](/Taiizor/Skylark/wiki/Lottery)
 * [Lottery](/Taiizor/Skylark/wiki/Lottery)
 * [Storage](/Taiizor/Skylark/wiki/Storage)
 * [Unicode](/Taiizor/Skylark/wiki/Unicode)
