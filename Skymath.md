@@ -109,8 +109,6 @@
         </tr>
     </tbody>
 </table>
-
-
 <h4>Return Value</h4>
 <p>The average of all elements as type <code>TOut</code>.</p>
 <p><strong>Examples</strong></p>
@@ -122,18 +120,3 @@
 <span class="kt">int</span> <span class="n">averageInt</span> <span class="o">=</span> <span class="nc">Skymath</span><span class="o">.</span><span class="na">Average</span><span class="o"><</span><span class="kt">int</span><span class="o">,</span> <span class="kt">int</span><span class="o">,</span> <span class="kt">int</span><span class="o">>(</span><span class="n">numbers</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="o">(</span><span class="n">sum</span><span class="p">,</span> <span class="n">next</span><span class="p">)</span> <span class="o">=></span> <span class="n">sum</span> <span class="o">+</span> <span class="n">next</span><span class="p">,</span> <span class="o">(</span><span class="n">sum</span><span class="p">,</span> <span class="n">count</span><span class="p">)</span> <span class="o">=></span> <span class="n">sum</span> <span class="o">/</span> <span class="n">count</span><span class="p">);</span> <span class="c1">// Output: 2</span>
 <span class="c1">// Find the average of floats.</span>
 <span class="kt">float</span><span class="p">[]</span> <span class="n">floatNumbers</span> <span class="o">
-
-
-<h4>Return Value</h4>
-<p>The average value of all elements.</p>
-<p><strong>Examples</strong></p>
-<div class="highlight highlight-source-cs">
-    <pre><span class="c1">// For calculating the average of integers.</span>
-<span class="kd">using</span> <span class="nx">System</span><span class="p">;</span>
-<span class="kd">using</span> <span class="nx">System</span><span class="o">.</span><span class="nx">Collections</span><span class="o">.</span><span class="nx">Generic</span><span class="p">;</span>
-<span class="kd">using</span> <span class="nx">Skylark</span><span class="p">;</span>
-<span class="kt">int</span> <span class="n">average</span> <span class="o">=</span> <span class="nc">Skymath</span><span class="o">.</span><span class="na">Average</span><span class="o"><</span><span class="kt">int</span><span class="p">,</span> <span class="kt">int</span><span class="p">,</span> <span class="kt">int</span><span class="o">>(</span>
-<span class="k">new</span> <span class="nx">List</span><span class="o"><</span><span class="kt">int</span><span class="o">>()</span> <span class="p">{</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">7</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">9</span><span class="p">,</span> <span class="mi">10</span><span class="p">},</span>
-<span class="mi">0</span><span class="p">,</span>
-<span class="p">(</span><span class="kt">int</span> <span class="n">sum</span><span class="p">,</span> <span class="kt">int</span> <span class="n">i</span><span class="p">)</span> <span class="o">=></span> <span class="n">sum</span> <span class="o">+</span> <span class="n">i</span><span class="p">,</span>
-<span class="p">(</span><span class="kt">int</span> <span class="n">sum</span><span class="p">,</span> <span class="kt">int</span> <span class="n">count</span><span class="p">)</span> <span class="o">=></span> <span class="n">sum</span> <span class="o">/</span> <span class="
