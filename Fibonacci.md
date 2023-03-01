@@ -1,6 +1,6 @@
 <h1>Fibonacci Class - Skylark.Standard.Helper Namespace</h1>
 <p>The <code>Fibonacci</code> class provides methods to generate Fibonacci sequences of different numeric types.</p>
-<h2>Namespace</h2>
+<!--<h2>Namespace</h2>
 <p>The Fibonacci class is defined in the Skylark.Standard.Helper namespace.</p>
 <h2>Using Statement</h2>
 <p>The following using statement is required to access the Fibonacci class:</p>
@@ -11,7 +11,7 @@ using Skylark.Standard.Helper;</code></pre>
 <pre><code>public static class Fibonacci
 {
     // methods here
-}</code></pre>
+}</code></pre>-->
 <h2>Methods</h2>
 <p>The Fibonacci class provides the following methods:</p>
 <h3>Int Method</h3>
