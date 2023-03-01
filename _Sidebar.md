@@ -95,6 +95,8 @@
 * [Adaptation](/Taiizor/Skylark/wiki/Adaptation)
     * [Methods](/Taiizor/Skylark/wiki/Adaptation#Methods)
     * [Example Usage](/Taiizor/Skylark/wiki/Adaptation#Example-Usage)
+* [Converter](/Taiizor/Skylark/wiki/Converter)
+    * [Methods](/Taiizor/Skylark/wiki/Converter#Methods)
 
 ## The community
 * [Discord](https://discord.gg/nxG977byXb)
