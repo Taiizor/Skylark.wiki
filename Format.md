@@ -1,5 +1,5 @@
 <h1>Format Class - Skylark.Helper Namespace</h1>
-<p>A static class that provides various formatting methods.</p>
+<p>The <code>Format</code> class that provides various formatting methods.</p>
 <h2>Methods</h2>
 <table>
 	<tr>
