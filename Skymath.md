@@ -45,6 +45,17 @@
 </table>
 <h4>Return Value</h4>
 <p>The clamped value.</p>
+<p><strong>Examples</strong></p>
+<div class="highlight highlight-source-cs">
+    <pre><span class="kd">using</span> <span class="nx">Skylark</span><span class="p">;</span>
+
+<span class="kt">int</span> <span class="n">value</span> <span class="o">=</span> <span class="mi">10</span><span class="p">;</span>
+<span class="kt">int</span> <span class="n">min</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
+<span class="kt">int</span> <span class="n">max</span> <span class="o">=</span> <span class="mi">5</span><span class="p">;</span>
+<span class="kt">int</span> <span class="n">clampedValue</span> <span class="o">=</span> <span class="nc">Skymath</span><span class="o">.</span><span class="na">Clamp</span><span class="o">&lt;</span><span class="kt">int</span><span class="o">&gt;(</span><span class="n">value</span><span class="p">,</span> <span class="n">min</span><span class="p">,</span> <span class="n">max</span><span class="p">);</span> <span class="c1">// Output: 5</span>
+</pre>
+</div>
+<h3><span id="Skylark.Helper.Skymath.Average`3(IEnumerable{TIn},TSum,System.Func{TSum,TIn,TSum},System.Func{TSum,System.Int32,TOut})" class="mw-headline">Skylark.Helper.Skymath.Average&lt;TIn, TSum, TOut&gt;(IEnumerable&lt;TIn&gt;, TSum, System.Func&lt;TSum, TIn, TSum&gt;, System.Func&lt;TSum, System.Int32, TOut&gt;)</span></h3>
 <h3>Average Method</h3>
 <p>The <code>Average</code> method finds the average of all elements given. It is implemented entirely by the user to be compatible between any types.</p>
 <h4>Syntax</h4>
@@ -76,14 +87,3 @@
         </tr>
     </tbody>
 </table>
-<p><strong>Examples</strong></p>
-<div class="highlight highlight-source-cs">
-    <pre><span class="kd">using</span> <span class="nx">Skylark</span><span class="p">;</span>
-
-<span class="kt">int</span> <span class="n">value</span> <span class="o">=</span> <span class="mi">10</span><span class="p">;</span>
-<span class="kt">int</span> <span class="n">min</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
-<span class="kt">int</span> <span class="n">max</span> <span class="o">=</span> <span class="mi">5</span><span class="p">;</span>
-<span class="kt">int</span> <span class="n">clampedValue</span> <span class="o">=</span> <span class="nc">Skymath</span><span class="o">.</span><span class="na">Clamp</span><span class="o">&lt;</span><span class="kt">int</span><span class="o">&gt;(</span><span class="n">value</span><span class="p">,</span> <span class="n">min</span><span class="p">,</span> <span class="n">max</span><span class="p">);</span> <span class="c1">// Output: 5</span>
-</pre>
-</div>
-<h3><span id="Skylark.Helper.Skymath.Average`3(IEnumerable{TIn},TSum,System.Func{TSum,TIn,TSum},System.Func{TSum,System.Int32,TOut})" class="mw-headline">Skylark.Helper.Skymath.Average&lt;TIn, TSum, TOut&gt;(IEnumerable&lt;TIn&gt;, TSum, System.Func&lt;TSum, TIn, TSum&gt;, System.Func&lt;TSum, System.Int32, TOut&gt;)</span></h3>
