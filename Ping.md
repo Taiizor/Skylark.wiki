@@ -48,4 +48,4 @@ Console.WriteLine("Result: {0}", result.Result);</code></pre>
         <pre>
         <code>using Skylark.Standard.Extension.Ping;
 Task&lt;SPP&gt; result await PingExtension.SendAsync("www.google.com");
-Console.WriteLine("Result: {0}", result.Result);</code></pre>
+Console.WriteLine("Result: {0}", result.Result.Result);</code></pre>
