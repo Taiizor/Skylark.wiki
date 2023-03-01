@@ -50,6 +50,7 @@
     * [DetectType Enumeration](/Taiizor/Skylark/wiki/Detect#DetectType-Enumeration)
     * [Properties](/Taiizor/Skylark/wiki/Detect#Properties)
     * [Example Usage](/Taiizor/Skylark/wiki/Detect#Example-Usage)
+* [Encode](/Taiizor/Skylark/wiki/Encode)
 * [Length](/Taiizor/Skylark/wiki/Length)
     * [Methods](/Taiizor/Skylark/wiki/Length#Methods)
     * [Text](/Taiizor/Skylark/wiki/Length#Text)
