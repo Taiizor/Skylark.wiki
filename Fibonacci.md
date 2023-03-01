@@ -1,5 +1,5 @@
-<h1>Fibonacci Class</h1>
-<p>The Fibonacci class provides methods to generate Fibonacci sequences of different numeric types.</p>
+<h1>Fibonacci Class - Skylark.Standard.Helper Namespace</h1>
+<p>The <code>Fibonacci</code> class provides methods to generate Fibonacci sequences of different numeric types.</p>
 <h2>Namespace</h2>
 <p>The Fibonacci class is defined in the Skylark.Standard.Helper namespace.</p>
 <h2>Using Statement</h2>
