@@ -103,8 +103,7 @@
 </pre>
 <h2>Example Usage</h2>
 <p>The following example demonstrates how to use the <code>Detect</code> class to determine the decimal separator character and corresponding enumeration value in the current culture: </p>
-<pre>
-	<code>// Detect the decimal separator character
+<pre><code>// Detect the decimal separator character
 char decimalSeparator = Detect.Char;
 Console.WriteLine($"Decimal separator: {decimalSeparator}");
 
@@ -126,5 +125,4 @@ Console.WriteLine($"Decimal separator string: {decimalSeparatorString}");
 
 // Get the opposite decimal separator as a string
 string oppositeDecimalSeparatorString = Detect.StringCross;
-Console.WriteLine($"Opposite decimal separator string: {oppositeDecimalSeparatorString}");</code>
-</pre>
+Console.WriteLine($"Opposite decimal separator string: {oppositeDecimalSeparatorString}");</code></pre>
