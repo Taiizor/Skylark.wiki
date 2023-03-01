@@ -4,12 +4,12 @@
 <p>The <code>Detect</code> class is defined within the <code>Skylark.Helper</code> namespace.</p>
 <h2>Fields</h2>
 <ul>
-<li><code>Char</code>: Gets the decimal separator character in the current culture.</li>
-<li><code>CharCross</code>: Gets the opposite decimal separator character in the current culture.</li>
-<li><code>Enum</code>: Gets the <code>SEDT</code> enumeration value that corresponds to the <code>Char</code> field.</li>
-<li><code>EnumCross</code>: Gets the <code>SEDT</code> enumeration value that corresponds to the <code>CharCross</code> field.</li>
-<li><code>String</code>: Gets the string representation of the <code>Char</code> field.</li>
-<li><code>StringCross</code>: Gets the string representation of the <code>CharCross</code> field.</li>
+    <li><code>Char</code>: Gets the decimal separator character in the current culture.</li>
+    <li><code>CharCross</code>: Gets the opposite decimal separator character in the current culture.</li>
+    <li><code>Enum</code>: Gets the <code>SEDT</code> enumeration value that corresponds to the <code>Char</code> field.</li>
+    <li><code>EnumCross</code>: Gets the <code>SEDT</code> enumeration value that corresponds to the <code>CharCross</code> field.</li>
+    <li><code>String</code>: Gets the string representation of the <code>Char</code> field.</li>
+    <li><code>StringCross</code>: Gets the string representation of the <code>CharCross</code> field.</li>
 </ul>
 <h3>SEDT Enumeration</h3>
 <p>The <code>SEDT</code> enumeration specifies the type of decimal separator character detected.</p>
