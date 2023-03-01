@@ -1,7 +1,7 @@
 <h1>Detect Class - Skylark.Helper Namespace</h1>
 <p>The <code>Detect</code> class provides static methods and properties for detecting the decimal separator character in the current culture.</p>
-<p>The <code>Detect</code> class provides static properties and methods for detecting the type of separator character used in numerical values.</p>
-<!--<h2>Namespace</h2>
+<!--<p>The <code>Detect</code> class provides static properties and methods for detecting the type of separator character used in numerical values.</p>
+<h2>Namespace</h2>
 <p>The <code>Detect</code> class is defined within the <code>Skylark.Helper</code> namespace.</p>-->
 <h2>Fields</h2>
 <ul>
