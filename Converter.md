@@ -29,11 +29,12 @@
 </ul>
 <p>The <code>Check</code> method is a private helper method that checks if a given string matches an enumeration value.</p>
 <p>The <code>TryGetEnum</code> method is a generic helper method that tries to parse a string into an enumeration value of the specified type.</p>
-<h2>Example</h2>
+<h2>Example Usage</h2>
 <p>The following example demonstrates how to use the <code>Converter</code> class to convert a string to an enumeration value:</p>
 <pre><code class="language-csharp">using Skylark.Enum;
+using Skylark.Helper;
 
 string input = "Bit";
-SEST result = Converter.Convert(input);
+StorageType result = Converter.Convert(input);
 
 Console.WriteLine(result); // Outputs "Bit"</code></pre>
