@@ -79,4 +79,49 @@ foreach (int number in fibonacciNumbers)
 }
 // Output: 0 1 1 2 3 5 8 13 21 34 </code></pre>
 	<h3>Long Method</h3>
-	<p>The Long method returns an array of Fibonacci
+	<p>This method returns an array of <code>long</code> type Fibonacci numbers up to the specified count. The count must be between 2 and 93, inclusive.</p>
+	<h4>Parameters</h4>
+	<ul>
+	<li><code>Count</code> (optional): The number of Fibonacci numbers to generate. Defaults to 2.</li>
+	</ul>
+	<h4>Returns</h4>
+	<p>An array of <code>long</code> type Fibonacci numbers.</p>
+	<h4>Examples</h4>
+	<p>Get the first 10 Fibonacci numbers:</p>
+	<pre><code>long[] result = Skylark.Standard.Helper.Fibonacci.Long(10);
+	// result: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34]</code></pre>
+	<h3>LongAsync Method</h3>
+	<p>This method is the asynchronous version of <code>Long</code> method. It returns a task that generates an array of <code>long</code> type Fibonacci numbers up to the specified count. The count must be between 2 and 93, inclusive.</p>
+	<h4>Parameters</h4>
+	<ul>
+	<li><code>Count</code> (optional): The number of Fibonacci numbers to generate. Defaults to 2.</li>
+	</ul>
+	<h4>Returns</h4>
+	<p>A task that generates an array of <code>long</code> type Fibonacci numbers.</p>
+	<h4>Examples</h4>
+	<p>Get the first 10 Fibonacci numbers asynchronously:</p>
+	<pre><code>long[] result = await Skylark.Standard.Helper.Fibonacci.LongAsync(10);
+	// result: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34]</code></pre>
+	<h3>Decimal Method</h3>
+	<p>This method returns an array of <code>decimal</code> type Fibonacci numbers up to the specified count. The count must be between 2 and 140, inclusive.</p>
+	<h4>Parameters</h4>
+	<ul>
+	<li><code>Count</code> (optional): The number of Fibonacci numbers to generate. Defaults to 2.</li>
+	</ul>
+	<h4>Returns</h4>
+	<p>An array of <code>decimal</code> type Fibonacci numbers.</p>
+	<h4>Examples</h4>
+	<p>Get the first 10 Fibonacci numbers:</p>
+	<pre><code>decimal[] result = Skylark.Standard.Helper.Fibonacci.Decimal(10);
+	// result: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34]</code></pre>
+	<h3>DecimalAsync Method</h3>
+	<p>This method is the asynchronous version of <code>Decimal</code> method. It returns a task that generates an array of <code>decimal</code> type Fibonacci numbers up to the specified count. The count must be between 2 and 140, inclusive.</p>
+	<h4>Parameters</h4>
+	<ul>
+	<li><code>Count</code> (optional): The number of Fibonacci numbers to generate. Defaults to 2.</li>
+	</ul>
+	<h4>Returns</h4>
+	<p>A task that generates an array of <code>decimal</code> type Fibonacci numbers.</p>
+	<h4>Examples</h4>
+	<p>Get the first 10 Fibonacci numbers asynchronously:</p>
+	<pre><code>decimal[] result = await Skylark
