@@ -55,3 +55,48 @@ namespace Skylark.Helper
         private static string Formula => $"{10 / 3f}";
     }
 }</code></pre>
+
+
+
+<h1><code>Detect Class</code></h1>
+<p>The <code>Detect</code> class provides static properties and methods for detecting the type of separator character used in numerical values.</p>
+<h2>Properties</h2>
+<p><code>Char</code></p>
+<p>Returns the separator character used in numerical values. If the separator character is a dot ('.'), returns '.'; otherwise, returns ','.</p>
+<pre><code>public static char Char =&gt; Formula.Contains('.') ? '.' : ',';
+</code></pre>
+<p><code>CharCross</code></p>
+<p>Returns the opposite separator character of the one used in numerical values. If the separator character is a dot ('.'), returns ','; otherwise, returns '.'.</p>
+<pre><code>public static char CharCross =&gt; Char == '.' ? ',' : '.';
+</code></pre>
+<p><code>Enum</code></p>
+<p>Returns the <code>SEDT</code> value that corresponds to the separator character used in numerical values. If the separator character is a dot ('.'), returns <code>SEDT.Dot</code>; if the separator character is a comma (','), returns <code>SEDT.Comma</code>; otherwise, returns <code>SEDT.None</code>.</p>
+<pre><code>public static SEDT Enum =&gt; Char switch
+{
+    '.' =&gt; SEDT.Dot,
+    ',' =&gt; SEDT.Comma,
+    _ =&gt; SEDT.None,
+};
+</code></pre>
+<p><code>EnumCross</code></p>
+<p>Returns the <code>SEDT</code> value that corresponds to the opposite separator character of the one used in numerical values. If the separator character is a dot ('.'), returns <code>SEDT.Comma</code>; if the separator character is a comma (','), returns <code>SEDT.Dot</code>; otherwise, returns <code>SEDT.None</code>.</p>
+<pre><code>public static SEDT EnumCross =&gt; CharCross switch
+{
+    '.' =&gt; SEDT.Dot,
+    ',' =&gt; SEDT.Comma,
+    _ =&gt; SEDT.None,
+};
+</code></pre>
+<p><code>String</code></p>
+<p>Returns a string representation of the separator character used in numerical values. If the separator character is a dot ('.'), returns "."; otherwise, returns ",".</p>
+<pre><code>public static string String =&gt; $"{Char}";
+</code></pre>
+<p><code>StringCross</code></p>
+<p>Returns a string representation of the opposite separator character of the one used in numerical values. If the separator character is a dot ('.'), returns ","; otherwise, returns ".".</p>
+<pre><code>public static string StringCross =&gt; $"{CharCross}";
+</code></pre>
+<h2>Methods</h2>
+<p><code>private static string Formula</code></p>
+<p>Returns a string representation of a division formula, used to determine the separator character used in numerical values.</p>
+<pre><code>private static string Formula =&gt; $"{10 / 3f}";
+</code></pre>
