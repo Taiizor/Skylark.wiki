@@ -8,4 +8,9 @@
 		<li><code>HttpWebType</code> (SEHWT)</li>
 		<li><code>ModeStorageType</code> (SEMST)</li>
 		<li><code>QueryDomainType</code> (SEQDT)</li>
-		<li><code
+		<li><code>SpecialPasswordType</code> (SESLPT)</li>
+		<li><code>SimilarPasswordType</code> (SESRPT)</li>
+		<li><code>StorageType</code> (SEST)</li>
+		<li><code>TimeType</code> (SETET)</li>
+		<li><code>TaxType</code> (SETXT)</li>
+	</ul>
