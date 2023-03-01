@@ -13,6 +13,9 @@
 ### Extensions
 * [Tax](/Taiizor/Skylark/wiki/Tax)
 * [Url](/Taiizor/Skylark/wiki/Url)
+    * [Code Examples](/Taiizor/Skylark/wiki/Url#Code-Examples)
+    * [Encode](/Taiizor/Skylark/wiki/Url#EncodeString-Url--MUUMUrl)
+    * [EncodeAsync](/Taiizor/Skylark/wiki/Url#EncodeAsyncString-Url--MUUMUrl)
 * [Web](/Taiizor/Skylark/wiki/Web)
 * [Ping](/Taiizor/Skylark/wiki/Ping)
 * [Port](/Taiizor/Skylark/wiki/Port)
