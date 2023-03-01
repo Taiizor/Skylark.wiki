@@ -1,5 +1,6 @@
 <h3>Culture</h3>
-<p>A helper class for getting information about current and installed cultures.</p>
+<p>A static class that provides properties for accessing and modifying culture settings.</p>
+
 <table>
     <tr>
         <th>Property</th>
