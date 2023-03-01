@@ -69,7 +69,7 @@ foreach (int number in fibonacciNumbers)
 <pre><code>int[] fibonacciNumbers = await Fibonacci.IntAsync(10);
 foreach (int number in fibonacciNumbers)
 {
-Console.Write(number + " ");
+    Console.Write(number + " ");
 }
 // Output: 0 1 1 2 3 5 8 13 21 34 </code></pre>
 <h3>Long Method</h3>
