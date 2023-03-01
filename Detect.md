@@ -38,10 +38,7 @@
     <code>CharCross</code>
 </p>
 <p>Returns the opposite separator character of the one used in numerical values. If the separator character is a dot ('.'), returns ','; otherwise, returns '.'.</p>
-<pre>
-	<code>public static char CharCross =&gt; Char == '.' ? ',' : '.';
-</code>
-</pre>
+<pre><code>public static char CharCross =&gt; Char == '.' ? ',' : '.';</code></pre>
 <p>
     <code>Enum</code>
 </p>
