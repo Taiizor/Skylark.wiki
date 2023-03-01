@@ -1,4 +1,4 @@
-<h1>UrlExtension Sınıfı</h1>
+<h1>UrlExtension Class - Skylark.Standard.Helper Namespace</h1>
 
 <p><code>Skylark.Standard.Extension.Url</code> isim alanı altında bulunan <code>UrlExtension</code> sınıfı, URL kodlama ve çözme işlemleri için genişletme yöntemleri sağlar.</p>
 
