@@ -38,7 +38,8 @@
 
 ### Helpers
 * [Board](/Taiizor/Skylark/wiki/Board)
-    * [Alt Menü Öğesi](/Taiizor/Skylark/wiki/Alt-Munu-Ogesi)
+    * [Copy](/Taiizor/Skylark/wiki/Standard/Helper/Board/Copy)
+    * [Paste](/Taiizor/Skylark/wiki/Standard/Helper/Board/Paste)
 * [Length](/Taiizor/Skylark/wiki/Length)
 * [Format](/Taiizor/Skylark/wiki/Format)
 * [Culture](/Taiizor/Skylark/wiki/Culture)
