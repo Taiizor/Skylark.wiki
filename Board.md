@@ -1,4 +1,4 @@
-<h1>Board</h1>
+<h1>Board Class - Skylark.Standard.Helper Namespace</h1>
 <p>The <code>Board</code> class provides functions to manage a clipboard object.</p>
 <h2>Functions</h2>
 <h3>Copy</h3>
