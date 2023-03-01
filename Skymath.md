@@ -47,7 +47,7 @@
 <p>The clamped value.</p>
 <p><strong>Examples</strong></p>
 <div class="highlight highlight-source-cs">
-    <pre><span class="kd">using</span> <span class="nx">Skylark</span><span class="p">;</span>
+    <pre><span class="kd">using</span> <span class="nx">Skylark.Helper</span><span class="p">;</span>
 
 <span class="kt">int</span> <span class="n">value</span> <span class="o">=</span> <span class="mi">10</span><span class="p">;</span>
 <span class="kt">int</span> <span class="n">min</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
@@ -114,7 +114,7 @@
 <p><strong>Examples</strong></p>
 <div class="highlight highlight-source-cs">
     <pre>
-<span class="kd">using</span> <span class="nx">Skylark</span><span class="p">;</span>
+<span class="kd">using</span> <span class="nx">Skylark.Helper</span><span class="p">;</span>
 <span class="c1">// Find the average of integers.</span>
 <span class="kt">int</span><span class="p">[]</span> <span class="n">numbers</span> <span class="o">=</span> <span class="p">{</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">};</span>
 <span class="kt">int</span> <span class="n">averageInt</span> <span class="o">=</span> <span class="nc">Skymath</span><span class="o">.</span><span class="na">Average</span><span class="o"><</span><span class="kt">int</span><span class="o">,</span> <span class="kt">int</span><span class="o">,</span> <span class="kt">int</span><span class="o">>(</span><span class="n">numbers</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="o">(</span><span class="n">sum</span><span class="p">,</span> <span class="n">next</span><span class="p">)</span> <span class="o">=></span> <span class="n">sum</span> <span class="o">+</span> <span class="n">next</span><span class="p">,</span> <span class="o">(</span><span class="n">sum</span><span class="p">,</span> <span class="n">count</span><span class="p">)</span> <span class="o">=></span> <span class="n">sum</span> <span class="o">/</span> <span class="n">count</span><span class="p">);</span> <span class="c1">// Output: 2</span>
