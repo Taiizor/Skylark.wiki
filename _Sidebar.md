@@ -56,6 +56,9 @@
     * [BlendToAvg](/Taiizor/Skylark/wiki/Colorise#BlendToAvg)
 * [Numeric](/Taiizor/Skylark/wiki/Numeric)
 * [Currency](/Taiizor/Skylark/wiki/Currency)
+    * [Properties](/Taiizor/Skylark/wiki/Currency#Properties)
+    * [Methods](/Taiizor/Skylark/wiki/Currency#Methods)
+    * [Remarks](/Taiizor/Skylark/wiki/Currency#Remarks)
 * [Fibonacci](/Taiizor/Skylark/wiki/Fibonacci)
 * [Adaptation](/Taiizor/Skylark/wiki/Adaptation)
 
