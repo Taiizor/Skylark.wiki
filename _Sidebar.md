@@ -50,6 +50,8 @@
     * [Methods](/Taiizor/Skylark/wiki/Format#Methods)
 * [Culture](/Taiizor/Skylark/wiki/Culture)
 * [Colorise](/Taiizor/Skylark/wiki/Colorise)
+    * [ToBlend](/Taiizor/Skylark/wiki/Colorise#ToBlend)
+    * [ToBlendAsync](/Taiizor/Skylark/wiki/Colorise#ToBlendAsync)
 * [Numeric](/Taiizor/Skylark/wiki/Numeric)
 * [Currency](/Taiizor/Skylark/wiki/Currency)
 * [Fibonacci](/Taiizor/Skylark/wiki/Fibonacci)
