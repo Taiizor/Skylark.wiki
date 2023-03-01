@@ -74,6 +74,9 @@ Console.WriteLine(encodedUrl); // Output: "https%3A%2F%2Fwww.example.com%2Fsearc
 string decodedUrl = UrlExtension.Decode(encodedUrl);
 Console.WriteLine(decodedUrl); // Output: "https://www.example.com/search?q=skylark"
 </code></pre>
+
+
+
 <!--<h1>UrlExtension Sınıfı - Skylark.Standard.Helper İsim alanı</h1>
 <p><code>Skylark.Standard.Extension.Url</code> isim alanı altında bulunan <code>UrlExtension</code> sınıfı, URL kodlama ve çözme işlemleri için genişletme yöntemleri sağlar.</p>
 <h2>Kod Örnekleri</h2>
