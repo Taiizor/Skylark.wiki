@@ -22,8 +22,7 @@
 <h4>Dönen Değerler</h4>
 <p>Kodlanmış URL.</p>
 <h4>Kod Örneği</h4>
-<pre><code>
-string url = "https://www.example.com/search?q=skylark";
+<pre><code>string url = "https://www.example.com/search?q=skylark";
 string encodedUrl = UrlExtension.Encode(url);
 Console.WriteLine(encodedUrl); // Çıktı: "https%3A%2F%2Fwww.example.com%2Fsearch%3Fq%3Dskylark"
 </code></pre>
@@ -47,8 +46,7 @@ Console.WriteLine(encodedUrl); // Çıktı: "https%3A%2F%2Fwww.example.com%2Fsea
 <h4>Dönen Değerler</h4>
 <p>Kodlanmış URL.</p>
 <h4>Kod Örneği</h4>
-<pre><code>
-string url = "https://www.example.com/search?q=skylark";
+<pre><code>string url = "https://www.example.com/search?q=skylark";
 string encodedUrl = await UrlExtension.EncodeAsync(url);
 Console.WriteLine(encodedUrl); // Çıktı: "https%3A%2F%2Fwww.example.com%2Fsearch%3Fq%3Dskylark"
 </code></pre>
@@ -72,8 +70,7 @@ Console.WriteLine(encodedUrl); // Çıktı: "https%3A%2F%2Fwww.example.com%2Fsea
 <h4>Dönen Değerler</h4>
 <p>Çözülmüş URL.</p>
 <h4>Kod Örneği</h4>
-<pre><code>
-string encodedUrl = "https%3A%2F%2Fwww.example.com%2Fsearch%3Fq%3Dskylark";
+<pre><code>string encodedUrl = "https%3A%2F%2Fwww.example.com%2Fsearch%3Fq%3Dskylark";
 string decodedUrl = UrlExtension.Decode(encodedUrl);
 Console.WriteLine(decodedUrl); // Çıktı: "https://www.example.com/search?q=skylark"
 </code></pre>
@@ -97,8 +94,7 @@ Console.WriteLine(decodedUrl); // Çıktı: "https://www.example.com/search?q=sk
 <h4>Dönen Değerler</h4>
 <p>Çözülmüş URL.</p>
 <h4>Kod Örneği</h4>
-<pre><code>
-string encodedUrl = "https%3A%2F%2Fwww.example.com%2Fsearch%3Fq%3Dskylark";
+<pre><code>string encodedUrl = "https%3A%2F%2Fwww.example.com%2Fsearch%3Fq%3Dskylark";
 string decodedUrl = await UrlExtension.DecodeAsync(encodedUrl);
 Console.WriteLine(decodedUrl); // Çıktı: "https://www.example.com/search?q=skylark"
 </code></pre>
