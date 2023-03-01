@@ -1,5 +1,5 @@
 <h1>Culture Class - Skylark.Helper Namespace</h1>
-<p>A static class that provides properties for accessing and modifying culture settings.</p>
+<p>The <code>Culture</code> class that provides properties for accessing and modifying culture settings.</p>
 
 <table>
     <tr>
