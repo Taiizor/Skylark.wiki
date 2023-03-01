@@ -2,7 +2,7 @@
 <p>
     The <code>Length</code> class provides helper functions for working with string lengths and clamping integers.
 </p>
-<h3>Functions</h3>
+<h3>Methods</h3>
 <h4>Text</h4>
 <p>
     Returns the given string if its length is less than or equal to <code>SMI.TextLength</code>, or the provided backup string if it is longer.
