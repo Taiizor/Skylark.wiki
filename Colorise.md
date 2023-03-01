@@ -1,5 +1,5 @@
 <h1>Colorise</h1>
-<p>A static class for color blending operations.</p>
+<p>A static helper class that provides color blending functionality.</p>
 <h2>Methods</h2>
 <h3>ToBlend</h3>
 <p>Blends the given color with another color.</p>
@@ -29,12 +29,6 @@
 </ul>
 <h4>Returns:</h4>
 <p>The blended byte.</p>
-
-
-
-<h1>Colorise</h1>
-<p>A static helper class that provides color blending functionality.</p>
-
 <table>
     <thead>
         <tr>
@@ -59,7 +53,6 @@
         </tr>
     </tbody>
 </table>
-
 <table>
     <thead>
         <tr>
