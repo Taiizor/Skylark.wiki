@@ -1,8 +1,8 @@
 <h1>Detect Class - Skylark.Helper Namespace</h1>
 <p>The <code>Detect</code> class provides static methods and properties for detecting the decimal separator character in the current culture.</p>
 <!--<p>The <code>Detect</code> class provides static properties and methods for detecting the type of separator character used in numerical values.</p>
-<h2>Namespace</h2>
-<p>The <code>Detect</code> class is defined within the <code>Skylark.Helper</code> namespace.</p>-->
+    <h2>Namespace</h2>
+    <p>The <code>Detect</code> class is defined within the <code>Skylark.Helper</code> namespace.</p>-->
 <h2>Fields</h2>
 <ul>
     <li><code>Char</code>: Gets the decimal separator character in the current culture.</li>
@@ -21,9 +21,6 @@
     Comma
 }
 </code></pre>
-
-
-
 <h2>Properties</h2>
 <p><code>Char</code></p>
 <p>Returns the separator character used in numerical values. If the separator character is a dot ('.'), returns '.'; otherwise, returns ','.</p>
@@ -64,8 +61,6 @@
 <p>Returns a string representation of a division formula, used to determine the separator character used in numerical values.</p>
 <pre><code>private static string Formula =&gt; $"{10 / 3f}";
 </code></pre>
-
-
 <h2>Example Usage</h2>
 <p>The following example demonstrates how to use the <code>Detect</code> class to determine the decimal separator character and corresponding enumeration value in the current culture:</p>
 <pre><code>using Skylark.Helper;
