@@ -75,4 +75,80 @@ Console.WriteLine(encodedUrl); // Çıktı: "https%3A%2F%2Fwww.example.com%2Fsea
     <thead>
         <tr>
             <th>İsim</th>
-            <th>A
+            <th>Açıklama</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Url</code></td>
+<td>URL'nin çözülmesi gereken sürümü. Varsayılan değer, <code>Skylark.Standard.Manage.Url.UrlManage.Url</code> sabitidir.</td>
+</tr>
+</tbody>
+
+</table>
+<h4>Dönen Değerler</h4>
+<p>Çözülmüş URL.</p>
+<h4>Kod Örneği</h4>
+<pre><code>
+string encodedUrl = "https%3A%2F%2Fwww.example.com%2Fsearch%3Fq%3Dskylark";
+string decodedUrl = UrlExtension.Decode(encodedUrl);
+Console.WriteLine(decodedUrl); // Çıktı: "https://www.example.com/search?q=skylark"
+</code></pre>
+<h3><code>DecodeAsync(string Url = MUUM.Url)</code></h3>
+<p>Belirtilen URL'yi asenkron olarak çözer.</p>
+<h4>Parametreler</h4>
+<table>
+    <thead>
+        <tr>
+            <th>İsim</th>
+            <th>Açıklama</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><code>Url</code></td>
+            <td>URL'nin çözülmesi gereken sürümü. Varsayılan değer, <code>Skylark.Standard.Manage.Url.UrlManage.Url</code> sabitidir.</td>
+        </tr>
+    </tbody>
+</table>
+<h4>Dönen Değerler</h4>
+<p>Çözülmüş URL.</p>
+<h4>Kod Örneği</h4>
+<pre><code>
+string encodedUrl = "https%3A%2F%2Fwww.example.com%2Fsearch%3Fq%3Dskylark";
+string decodedUrl = await UrlExtension.DecodeAsync(encodedUrl);
+Console.WriteLine(decodedUrl); // Çıktı: "https://www.example.com/search?q=skylark"
+</code></pre>
+<h2>Kaynak Kodu</h2>
+<p><code>UrlExtension</code> sınıfının kaynak kodu aşağıda gösterilmiştir:</p>
+<pre><code>
+using System;
+using System.Net;
+using System.Threading.Tasks;
+
+namespace Skylark.Standard.Helper.Url
+{
+    public static class UrlExtension
+    {
+        public static string Encode(this string Url)
+        {
+            return WebUtility.UrlEncode(Url);
+        }
+
+        public static async Task<string> EncodeAsync(this string Url)
+        {
+            return await Task.Run(() => Encode(Url));
+        }
+
+        public static string Decode(this string Url)
+        {
+            return WebUtility.UrlDecode(Url);
+        }
+
+        public static async Task<string> DecodeAsync(this string Url)
+        {
+            return await Task.Run(() => Decode(Url));
+        }
+    }
+}
+</code></pre>
