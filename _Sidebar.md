@@ -60,7 +60,7 @@
     * [GetBytes](/Taiizor/Skylark/wiki/Encode#GetBytes)
     * [GetString](/Taiizor/Skylark/wiki/Encode#GetString)
     * [Enums](/Taiizor/Skylark/wiki/Encode#Enums)
-    * [Exceptions](/Taiizor/Skylark/wiki/Encode#Exceptions)
+    * [Exceptions](/Taiizor/Skylark/wiki/Encode#Exceptions-2)
 * [Format](/Taiizor/Skylark/wiki/Format)
     * [Methods](/Taiizor/Skylark/wiki/Format#Methods)
 * [Culture](/Taiizor/Skylark/wiki/Culture)
