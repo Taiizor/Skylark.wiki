@@ -54,28 +54,24 @@
     <code>Enum</code>
 </p>
 <p>Returns the <code>SEDT</code> value that corresponds to the separator character used in numerical values. If the separator character is a dot ('.'), returns <code>SEDT.Dot</code>; if the separator character is a comma (','), returns <code>SEDT.Comma</code>; otherwise, returns <code>SEDT.None</code>. </p>
-<pre>
-	<code>public static SEDT Enum =&gt; Char switch
+<pre><code>public static SEDT Enum =&gt; Char switch
 {
     '.' =&gt; SEDT.Dot,
     ',' =&gt; SEDT.Comma,
     _ =&gt; SEDT.None,
 };
-</code>
-</pre>
+</code></pre>
 <p>
     <code>EnumCross</code>
 </p>
 <p>Returns the <code>SEDT</code> value that corresponds to the opposite separator character of the one used in numerical values. If the separator character is a dot ('.'), returns <code>SEDT.Comma</code>; if the separator character is a comma (','), returns <code>SEDT.Dot</code>; otherwise, returns <code>SEDT.None</code>. </p>
-<pre>
-	<code>public static SEDT EnumCross =&gt; CharCross switch
+<pre><code>public static SEDT EnumCross =&gt; CharCross switch
 {
     '.' =&gt; SEDT.Dot,
     ',' =&gt; SEDT.Comma,
     _ =&gt; SEDT.None,
 };
-</code>
-</pre>
+</code></pre>
 <p>
     <code>String</code>
 </p>
