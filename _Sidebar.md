@@ -61,6 +61,8 @@
     * [Remarks](/Taiizor/Skylark/wiki/Currency#Remarks)
 * [Fibonacci](/Taiizor/Skylark/wiki/Fibonacci)
     * [Methods](/Taiizor/Skylark/wiki/Fibonacci#Methods)
+    * [IntMethod](/Taiizor/Skylark/wiki/Fibonacci#Int-Method)
+    * [IntAsyncMethod](/Taiizor/Skylark/wiki/Fibonacci#Int-Async-Method)
 * [Adaptation](/Taiizor/Skylark/wiki/Adaptation)
 
 ## The community
