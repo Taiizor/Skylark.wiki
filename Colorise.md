@@ -29,6 +29,7 @@
 </ul>
 <h4>Returns:</h4>
 <p>The blended byte.</p>
+
 <table>
     <thead>
         <tr>
