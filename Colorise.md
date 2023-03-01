@@ -30,6 +30,8 @@
 <h4>Returns:</h4>
 <p>The blended byte.</p>
 
+<br/>
+
 <table>
     <thead>
         <tr>
