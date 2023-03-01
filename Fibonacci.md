@@ -10,7 +10,7 @@ using Skylark.Standard.Helper;</code></pre>
 <p>The Fibonacci class is declared as follows:</p>
 <pre><code>public static class Fibonacci
 {
-// methods here
+    // methods here
 }</code></pre>
 <h2>Methods</h2>
 <p>The Fibonacci class provides the following methods:</p>
