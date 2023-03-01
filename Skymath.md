@@ -86,34 +86,37 @@
         </tr>
     </tbody>
 </table>
+<h4>Type Parameters</h4>
+<table>
+    <thead>
+        <tr>
+            <th>Type Parameter</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><code>TIn</code></td>
+            <td>The type of the input elements.</td>
+        </tr>
+        <tr>
+            <td><code>TSum</code></td>
+            <td>The type of the summing variable.</td>
+        </tr>
+        <tr>
+            <td><code>TOut</code></td>
+            <td>The type of the output average.</td>
+        </tr>
+    </tbody>
+</table>
+<h4>Return Value</h4>
+<p>The average of all elements as type <code>TOut</code>.</p>
+<p><strong>Examples</strong></p>
+<div class="highlight highlight-source-cs">
+    <pre><span class="kd">using</span> <span class="nx">Skylark</span><span class="p">;</span>
+<span class="c1">// Find the average of integers.</span>
+<span class="kt">int</span><span class="p">[]</span> <span class="n">numbers</span> <span class="o">=</span> <span class="p">{</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">};</span>
+<span class="kt">int</span> <span class="n">averageInt</span> <span class="o">=</span> <span class="nc">Skymath</span><span class="o">.</span><span class="na">Average</span><span class="o"><</span><span class="kt">int</span><span class="o">,</span> <span class="kt">int</span><span class="o">,</span> <span class="kt">int</span><span class="o">>(</span><span class="n">numbers</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="o">(</span><span class="n">sum</span><span class="p">,</span> <span class="n">next</span><span class="p">)</span> <span class="o">=></span> <span class="n">sum</span> <span class="o">+</span> <span class="n">next</span><span class="p">,</span> <span class="o">(</span><span class="n">sum</span><span class="p">,</span> <span class="n">count</span><span class="p">)</span> <span class="o">=></span> <span class="n">sum</span> <span class="o">/</span> <span class="n">count</span><span class="p">);</span> <span class="c1">// Output: 2</span>
 
-
-<!DOCTYPE html>
-<html>
-<head>
-	<title>Skymath Class</title>
-</head>
-<body>
-	<h1>Skymath Class</h1>
-	<p>The <code>Skymath</code> class contains static methods for mathematical operations.</p>
-	<h2>Methods</h2>
-	<h3><code>Clamp</code></h3>
-	<p>Determines if a number is at least <code>Min</code> and at most <code>Max</code>. If <code>Value</code> is above <code>Max</code>, returns <code>Max</code>. If <code>Value</code> is below <code>Min</code>, returns <code>Min</code>.</p>
-	<h4>Parameters</h4>
-	<dl>
-		<dt><code>Value</code></dt>
-		<dd>The value to clamp</dd>
-		<dt><code>Min</code></dt>
-		<dd>Minimum value to compare</dd>
-		<dt><code>Max</code></dt>
-		<dd>Maximum value to compare</dd>
-	</dl>
-	<h4>Type Parameters</h4>
-	<dl>
-		<dt><code>T</code></dt>
-		<dd>The comparable type to clamp</dd>
-	</dl>
-	<h4>Returns</h4>
-	<p>The clamped value</p>
-	<h4>C# Signature</h4>
-	<pre><code class="language-csharp">public static T Clamp&lt
+<span class="c1">// Find the average of floats.</span>
+<span class="kt">float</span><span class="p">[]</span> <span class="n">floatNumbers</span> <span class="o">
