@@ -105,35 +105,35 @@
 <p>The following example demonstrates how to use the <code>Detect</code> class to determine the decimal separator character and corresponding enumeration value in the current culture: </p>
 <pre>
 	<code>using Skylark.Helper;
-using Skylark.Enum;
+	using Skylark.Enum;
 
-class Program
-{
-	static void Main()
+	class Program
 	{
-		// Detect the decimal separator character
-		char decimalSeparator = Detect.Char;
-		Console.WriteLine($"Decimal separator: {decimalSeparator}");
+		static void Main()
+		{
+			// Detect the decimal separator character
+			char decimalSeparator = Detect.Char;
+			Console.WriteLine($"Decimal separator: {decimalSeparator}");
 
-		// Detect the opposite decimal separator character
-		char oppositeDecimalSeparator = Detect.CharCross;
-		Console.WriteLine($"Opposite decimal separator: {oppositeDecimalSeparator}");
+			// Detect the opposite decimal separator character
+			char oppositeDecimalSeparator = Detect.CharCross;
+			Console.WriteLine($"Opposite decimal separator: {oppositeDecimalSeparator}");
 
-		// Detect the decimal separator as an Enum value
-		DetectType decimalSeparatorEnum = Detect.Enum;
-		Console.WriteLine($"Decimal separator Enum: {decimalSeparatorEnum}");
+			// Detect the decimal separator as an Enum value
+			DetectType decimalSeparatorEnum = Detect.Enum;
+			Console.WriteLine($"Decimal separator Enum: {decimalSeparatorEnum}");
 
-		// Detect the opposite decimal separator as an Enum value
-		DetectType oppositeDecimalSeparatorEnum = Detect.EnumCross;
-		Console.WriteLine($"Opposite decimal separator Enum: {oppositeDecimalSeparatorEnum}");
+			// Detect the opposite decimal separator as an Enum value
+			DetectType oppositeDecimalSeparatorEnum = Detect.EnumCross;
+			Console.WriteLine($"Opposite decimal separator Enum: {oppositeDecimalSeparatorEnum}");
 
-		// Get the decimal separator as a string
-		string decimalSeparatorString = Detect.String;
-		Console.WriteLine($"Decimal separator string: {decimalSeparatorString}");
+			// Get the decimal separator as a string
+			string decimalSeparatorString = Detect.String;
+			Console.WriteLine($"Decimal separator string: {decimalSeparatorString}");
 
-		// Get the opposite decimal separator as a string
-		string oppositeDecimalSeparatorString = Detect.StringCross;
-		Console.WriteLine($"Opposite decimal separator string: {oppositeDecimalSeparatorString}");
-	}
-}</code>
-</pre>
+			// Get the opposite decimal separator as a string
+			string oppositeDecimalSeparatorString = Detect.StringCross;
+			Console.WriteLine($"Opposite decimal separator string: {oppositeDecimalSeparatorString}");
+		}
+	}</code>
+</pre>	
