@@ -24,15 +24,12 @@
 </ul>
 <h3>DetectType Enumeration</h3>
 <p>The <code>SEDT</code> enumeration specifies the type of decimal separator character detected. </p>
-<pre>
-	<code>public enum DetectType
+<pre><code>public enum DetectType
 {
     Dot,
     None,
     Comma
-}
-</code>
-</pre>
+}</code></pre>
 <h2>Properties</h2>
 <p>
     <code>Char</code>
@@ -59,8 +56,7 @@
     '.' =&gt; SEDT.Dot,
     ',' =&gt; SEDT.Comma,
     _ =&gt; SEDT.None,
-};
-</code></pre>
+};</code></pre>
 <p>
     <code>EnumCross</code>
 </p>
@@ -70,16 +66,12 @@
     '.' =&gt; SEDT.Dot,
     ',' =&gt; SEDT.Comma,
     _ =&gt; SEDT.None,
-};
-</code></pre>
+};</code></pre>
 <p>
     <code>String</code>
 </p>
 <p>Returns a string representation of the separator character used in numerical values. If the separator character is a dot ('.'), returns "."; otherwise, returns ",".</p>
-<pre>
-	<code>public static string String =&gt; $"{Char}";
-</code>
-</pre>
+<pre><code>public static string String =&gt; $"{Char}";</code></pre>
 <p>
     <code>StringCross</code>
 </p>
