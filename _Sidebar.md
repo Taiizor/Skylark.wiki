@@ -32,7 +32,7 @@
 * [Speed](/Taiizor/Skylark/wiki/Speed)
 * [Lottery](/Taiizor/Skylark/wiki/Lottery)
 * [Storage](/Taiizor/Skylark/wiki/Storage)
-* [Browser](/Taiizor/Skylark/wiki/Lottery)
+* [Browser](/Taiizor/Skylark/wiki/Browser)
 * [Unicode](/Taiizor/Skylark/wiki/Unicode)
 * [Password](/Taiizor/Skylark/wiki/Password)
 * [JavaScript](/Taiizor/Skylark/wiki/JavaScript)
